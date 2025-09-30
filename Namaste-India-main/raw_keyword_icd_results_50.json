@@ -1,0 +1,3088 @@
+[
+  {
+    "ayush_code": "AYU",
+    "ayush_term": "diagnostic conditions",
+    "keywords": [
+      "diagnostic",
+      "conditions"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "diagnostic",
+        "code": "1868408442",
+        "title": "Harmful effects of drugs, medicaments or biological substances, not elsewhere classified"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "68789898",
+        "title": "Clinical findings on <em class='found'>diagnostic</em> imaging of lung"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "1642681966",
+        "title": "Clinical findings on <em class='found'>diagnostic</em> imaging of liver or biliary tract"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "1722455301",
+        "title": "Clinical findings on <em class='found'>diagnostic</em> imaging of limbs"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "1880083205",
+        "title": "Clinical findings on <em class='found'>diagnostic</em> imaging of skull and head"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "142781870",
+        "title": "Skin or other sensitisation tests"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "778830229",
+        "title": "Adverse cutaneous effects of <em class='found'>diagnostic</em> procedures"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "2001471600",
+        "title": "Clinical findings on <em class='found'>diagnostic</em> imaging of urinary organs"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "2122862035",
+        "title": "Abnormal <em class='found'>diagnostic</em> imaging results not elsewhere classified"
+      },
+      {
+        "keyword": "diagnostic",
+        "code": "356779665",
+        "title": "Clinical findings on <em class='found'>diagnostic</em> imaging of heart or coronary circulation"
+      }
+    ]
+  },
+  {
+    "ayush_code": "DIS",
+    "ayush_term": "disease/disorder",
+    "keywords": [
+      "disease",
+      "disorder"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "Disorders of muscles, unspecified"
+      },
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "Unspecified viral <em class='found'>disease</em>"
+      },
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "<em class='found'>Diseases</em> of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "Mononeuropathy of unspecified site"
+      },
+      {
+        "keyword": "disease",
+        "code": "1373335705",
+        "title": "Familial Mediterranean fever"
+      },
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "<em class='found'>Diseases</em> of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disease",
+        "code": "unspecified",
+        "title": "Unspecified bacterial <em class='found'>disease</em>"
+      },
+      {
+        "keyword": "disease",
+        "code": "520429137",
+        "title": "Bacterial infection of unspecified site"
+      }
+    ]
+  },
+  {
+    "ayush_code": "A",
+    "ayush_term": "derangement of dōṣa",
+    "keywords": [
+      "derangement"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "derangement",
+        "code": "392647661",
+        "title": "Certain specified joint <em class='found'>derangements</em>"
+      },
+      {
+        "keyword": "derangement",
+        "code": "other",
+        "title": "Other joint <em class='found'>derangements</em>"
+      },
+      {
+        "keyword": "derangement",
+        "code": "other",
+        "title": "Other specified disorders of fluid, electrolyte or acid-base balance"
+      },
+      {
+        "keyword": "derangement",
+        "code": "unspecified",
+        "title": "Internal <em class='found'>derangement</em> of knee, unspecified"
+      },
+      {
+        "keyword": "derangement",
+        "code": "other",
+        "title": "Other specified internal <em class='found'>derangement</em> of knee"
+      },
+      {
+        "keyword": "derangement",
+        "code": "2034137861",
+        "title": "Recurrent instability of joint"
+      },
+      {
+        "keyword": "derangement",
+        "code": "897101649",
+        "title": "Temporomandibular joint disorders"
+      },
+      {
+        "keyword": "derangement",
+        "code": "996795484",
+        "title": "Dislocation of shoulder joint"
+      },
+      {
+        "keyword": "derangement",
+        "code": "unspecified",
+        "title": "Tear of meniscus, current, unspecified"
+      },
+      {
+        "keyword": "derangement",
+        "code": "1424118853",
+        "title": "<em class='found'>Derangement</em> of meniscus due to old tear or injury"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AA",
+    "ayush_term": "disorders due to vāta",
+    "keywords": [
+      "disorders"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorders",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      },
+      {
+        "keyword": "disorders",
+        "code": "unspecified",
+        "title": "Mental, behavioural or neurodevelopmental <em class='found'>disorders</em>, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAA",
+    "ayush_term": "morbid state of dōṣa",
+    "keywords": [
+      "morbid",
+      "state"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "morbid",
+        "code": "1525902245",
+        "title": "Unknown or unspecified causes of <em class='found'>morbidity</em>"
+      },
+      {
+        "keyword": "morbid",
+        "code": "other",
+        "title": "Other specified disorders originating in the perinatal period"
+      },
+      {
+        "keyword": "morbid",
+        "code": "unspecified",
+        "title": "Unspecified unintentional cause of <em class='found'>morbidity</em> or mortality"
+      },
+      {
+        "keyword": "morbid",
+        "code": "unspecified",
+        "title": "External causes of <em class='found'>morbidity</em> or mortality, unspecified"
+      },
+      {
+        "keyword": "morbid",
+        "code": "other",
+        "title": "Other unintentional cause of <em class='found'>morbidity</em> or mortality"
+      },
+      {
+        "keyword": "morbid",
+        "code": "430238798",
+        "title": "Obesity in adults with BMI greater than or equal to 40.00 kg/m²"
+      },
+      {
+        "keyword": "morbid",
+        "code": "other",
+        "title": "Other specified external causes of <em class='found'>morbidity</em> or mortality"
+      },
+      {
+        "keyword": "morbid",
+        "code": "325994680",
+        "title": "Effects of hunger"
+      },
+      {
+        "keyword": "morbid",
+        "code": "292901392",
+        "title": "Obesity in children or adolescents"
+      },
+      {
+        "keyword": "morbid",
+        "code": "1612414496",
+        "title": "Exposure to controlled fire in building or structure"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SR11 (AAA-1)",
+    "ayush_term": "Accumulation of Vata pattern (TM2)",
+    "keywords": [
+      "accumulation",
+      "vata",
+      "pattern",
+      "characterized",
+      "impaired"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "accumulation",
+        "code": "unspecified",
+        "title": "Emphysema, unspecified"
+      },
+      {
+        "keyword": "accumulation",
+        "code": "unspecified",
+        "title": "Disorders of tyrosine metabolism, unspecified"
+      },
+      {
+        "keyword": "accumulation",
+        "code": "other",
+        "title": "Other specified inflammatory or other diseases of prostate"
+      },
+      {
+        "keyword": "accumulation",
+        "code": "783417456",
+        "title": "Iron overload diseases"
+      },
+      {
+        "keyword": "accumulation",
+        "code": "other",
+        "title": "Dementia due to other specified diseases classified elsewhere"
+      },
+      {
+        "keyword": "accumulation",
+        "code": "783417456",
+        "title": "Parkinsonism due to Neurodegeneration with brain iron <em class='found'>accumulation</em> NBIA"
+      },
+      {
+        "keyword": "accumulation",
+        "code": "803006786",
+        "title": "Dystonia associated with heredodegenerative disorders"
+      },
+      {
+        "keyword": "accumulation",
+        "code": "783417456",
+        "title": "Chorea due to Neurodegeneration with brain iron <em class='found'>accumulation</em> type 1"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Change in bowel habit, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "2006821354",
+        "title": "Borderline <em class='found'>pattern</em>"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SR12 (AAA-2)",
+    "ayush_term": "Aggravation of vata pattern (TM2)",
+    "keywords": [
+      "aggravation",
+      "vata",
+      "pattern",
+      "characterized",
+      "roughness"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "aggravation",
+        "code": "other",
+        "title": "Other specified dermatoses provoked by light or UV radiation"
+      },
+      {
+        "keyword": "aggravation",
+        "code": "1916703439",
+        "title": "Myotonia congenita"
+      },
+      {
+        "keyword": "aggravation",
+        "code": "other",
+        "title": "Other specified forms of psoriasis"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Change in bowel habit, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "2006821354",
+        "title": "Borderline <em class='found'>pattern</em>"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of cocaine, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of opioids, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of hallucinogens, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of nicotine, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of cannabis, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SR10  (AAA-2.1)",
+    "ayush_term": "Vitiation of vāta pattern (TM2)",
+    "keywords": [
+      "vitiation",
+      "pattern",
+      "characterized",
+      "abdominal",
+      "pain"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Change in bowel habit, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "2006821354",
+        "title": "Borderline <em class='found'>pattern</em>"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of cocaine, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of opioids, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of hallucinogens, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of nicotine, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of cannabis, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "unspecified",
+        "title": "Harmful <em class='found'>pattern</em> of use of caffeine, unspecified"
+      },
+      {
+        "keyword": "pattern",
+        "code": "1707380076",
+        "title": "Male <em class='found'>pattern</em> hair loss"
+      },
+      {
+        "keyword": "pattern",
+        "code": "1654612170",
+        "title": "Non-syndromic genetically-determined hypermelanosis or lentiginosis"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.2",
+    "ayush_term": "vitiated prāṇavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "hikk",
+      "hiccup"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Mental, behavioural or neurodevelopmental <em class='found'>disorders</em>, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.3",
+    "ayush_term": "vitiated udānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "choking",
+      "throat"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Mental, behavioural or neurodevelopmental <em class='found'>disorders</em>, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.4",
+    "ayush_term": "vitiated vyānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "stvabhra",
+      "decrease"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Mental, behavioural or neurodevelopmental <em class='found'>disorders</em>, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.5",
+    "ayush_term": "vitiated samānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "gulma",
+      "palpable"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Mental, behavioural or neurodevelopmental <em class='found'>disorders</em>, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.6",
+    "ayush_term": "vitiated apānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "pakv",
+      "rayar"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Mental, behavioural or neurodevelopmental <em class='found'>disorders</em>, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SR13(AAA-3)",
+    "ayush_term": "Spreading of vata pattern (TM2)",
+    "keywords": [
+      "spreading",
+      "vata",
+      "pattern",
+      "characterized",
+      "abnormal"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "spreading",
+        "code": "188156827",
+        "title": "Gangrene"
+      },
+      {
+        "keyword": "spreading",
+        "code": "849253504",
+        "title": "Chronic widespread pain"
+      },
+      {
+        "keyword": "spreading",
+        "code": "1467715547",
+        "title": "Unspecified carcinoma of unspecified site"
+      },
+      {
+        "keyword": "spreading",
+        "code": "unspecified",
+        "title": "Unspecified malignant neoplasms of unspecified sites"
+      },
+      {
+        "keyword": "spreading",
+        "code": "other",
+        "title": "Other specified malignant neoplasms of large intestine, site unspecified"
+      },
+      {
+        "keyword": "spreading",
+        "code": "1826627197",
+        "title": "Unspecified malignant epithelial neoplasm of bronchus or lung"
+      },
+      {
+        "keyword": "spreading",
+        "code": "other",
+        "title": "Other specified malignant neoplasm of liver"
+      },
+      {
+        "keyword": "spreading",
+        "code": "737272884",
+        "title": "Superficial <em class='found'>spreading</em> melanoma, primary"
+      },
+      {
+        "keyword": "spreading",
+        "code": "other",
+        "title": "Other specified malignant neoplasms of oesophagus"
+      },
+      {
+        "keyword": "spreading",
+        "code": "other",
+        "title": "Other specified malignant neoplasms of stomach"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SR14 (AAA-4)",
+    "ayush_term": "Depletion of vata pattern (TM2)",
+    "keywords": [
+      "depletion",
+      "vata",
+      "pattern",
+      "characterized",
+      "sluggishness"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "depletion",
+        "code": "578744597",
+        "title": "Dehydration"
+      },
+      {
+        "keyword": "depletion",
+        "code": "761639036",
+        "title": "Hypo-osmolality or hyponatraemia"
+      },
+      {
+        "keyword": "depletion",
+        "code": "unspecified",
+        "title": "Unspecified undernutrition"
+      },
+      {
+        "keyword": "depletion",
+        "code": "1586177000",
+        "title": "Hypokalaemia"
+      },
+      {
+        "keyword": "depletion",
+        "code": "unspecified",
+        "title": "Volume <em class='found'>depletion</em>, unspecified"
+      },
+      {
+        "keyword": "depletion",
+        "code": "other",
+        "title": "Other specified volume <em class='found'>depletion</em>"
+      },
+      {
+        "keyword": "depletion",
+        "code": "1729182645",
+        "title": "Lymphocyte <em class='found'>depleted</em> classical Hodgkin lymphoma"
+      },
+      {
+        "keyword": "depletion",
+        "code": "1159345506",
+        "title": "Mitochondrial DNA <em class='found'>depletion</em> syndromes"
+      },
+      {
+        "keyword": "depletion",
+        "code": "592509093",
+        "title": "Hypovolaemia"
+      },
+      {
+        "keyword": "depletion",
+        "code": "362161517",
+        "title": "Iron deficiency"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB",
+    "ayush_term": "diseases due only to vitiated vāta",
+    "keywords": [
+      "diseases",
+      "only",
+      "vitiated"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "Disorders of muscles, unspecified"
+      },
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "Unspecified viral <em class='found'>disease</em>"
+      },
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "<em class='found'>Diseases</em> of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "Mononeuropathy of unspecified site"
+      },
+      {
+        "keyword": "diseases",
+        "code": "1373335705",
+        "title": "Familial Mediterranean fever"
+      },
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "<em class='found'>Diseases</em> of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "diseases",
+        "code": "unspecified",
+        "title": "Unspecified bacterial <em class='found'>disease</em>"
+      },
+      {
+        "keyword": "diseases",
+        "code": "520429137",
+        "title": "Bacterial infection of unspecified site"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SQ00 (AAB-1)",
+    "ayush_term": "Delirium disorder (TM2)",
+    "keywords": [
+      "delirium",
+      "disorder",
+      "characterised",
+      "irrelevant",
+      "irrational"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "delirium",
+        "code": "unspecified",
+        "title": "<em class='found'>Delirium</em>, unspecified or unknown cause"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1015017717",
+        "title": "<em class='found'>Delirium</em> due to disease classified elsewhere"
+      },
+      {
+        "keyword": "delirium",
+        "code": "other",
+        "title": "<em class='found'>Delirium</em>, other specified cause"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1217486356",
+        "title": "Alcohol-induced <em class='found'>delirium</em>"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1919913834",
+        "title": "Cocaine-induced <em class='found'>delirium</em>"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1416205973",
+        "title": "Opioid-induced <em class='found'>delirium</em>"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1863378901",
+        "title": "Hallucinogen-induced <em class='found'>delirium</em>"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1441674923",
+        "title": "Cannabis-induced <em class='found'>delirium</em>"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1505501372",
+        "title": "Clouding of consciousness"
+      },
+      {
+        "keyword": "delirium",
+        "code": "1215823328",
+        "title": "Thyroid crisis"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SQ05(AAB-2)",
+    "ayush_term": "Lack of concentration, confusion disorder (TM2)",
+    "keywords": [
+      "lack",
+      "concentration",
+      "confusion",
+      "disorder",
+      "characterised"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "lack",
+        "code": "unspecified",
+        "title": "<em class='found'>Lack</em> of expected normal physiological development, unspecified"
+      },
+      {
+        "keyword": "lack",
+        "code": "2137507044",
+        "title": "Anorexia"
+      },
+      {
+        "keyword": "lack",
+        "code": "unspecified",
+        "title": "Amnesia, unspecified"
+      },
+      {
+        "keyword": "lack",
+        "code": "1325772378",
+        "title": "Homelessness"
+      },
+      {
+        "keyword": "lack",
+        "code": "1580775818",
+        "title": "Difficulty or need for assistance with community participation"
+      },
+      {
+        "keyword": "lack",
+        "code": "1109546957",
+        "title": "Fatigue"
+      },
+      {
+        "keyword": "lack",
+        "code": "unspecified",
+        "title": "Female infertility without specification whether primary or secondary"
+      },
+      {
+        "keyword": "lack",
+        "code": "13746702",
+        "title": "Unintentional <em class='found'>lack</em> of water"
+      },
+      {
+        "keyword": "lack",
+        "code": "53324392",
+        "title": "Unintentional <em class='found'>lack</em> of food"
+      },
+      {
+        "keyword": "lack",
+        "code": "1877391879",
+        "title": "<em class='found'>Lack</em> of physical exercise"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-3 (SP9Y)",
+    "ayush_term": "Generalized body ache disorder (TM2) ⇒",
+    "keywords": [
+      "generalized",
+      "body",
+      "ache",
+      "disorder"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "generalized",
+        "code": "282632809",
+        "title": "Disorders of calcium metabolism"
+      },
+      {
+        "keyword": "generalized",
+        "code": "other",
+        "title": "Other specified <em class='found'>general</em> symptoms"
+      },
+      {
+        "keyword": "generalized",
+        "code": "unspecified",
+        "title": "Unspecified malignant neoplasms of unspecified sites"
+      },
+      {
+        "keyword": "generalized",
+        "code": "other",
+        "title": "Other specified disorders of muscles"
+      },
+      {
+        "keyword": "generalized",
+        "code": "1060981106",
+        "title": "Dystrophic epidermolysis bullosa"
+      },
+      {
+        "keyword": "generalized",
+        "code": "other",
+        "title": "Other specified forms of morphoea"
+      },
+      {
+        "keyword": "generalized",
+        "code": "unspecified",
+        "title": "Multiple sclerosis, unspecified"
+      },
+      {
+        "keyword": "generalized",
+        "code": "1109546957",
+        "title": "Fatigue"
+      },
+      {
+        "keyword": "generalized",
+        "code": "unspecified",
+        "title": "Malignant neoplasm metastasis, unspecified"
+      },
+      {
+        "keyword": "generalized",
+        "code": "1899079867",
+        "title": "<em class='found'>General</em> mental examination"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-4 (SP9Y)",
+    "ayush_term": "Wasting of body part(s) disorder (TM2) ⇒",
+    "keywords": [
+      "wasting",
+      "body",
+      "part",
+      "disorder"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "wasting",
+        "code": "unspecified",
+        "title": "Cachexia, unspecified"
+      },
+      {
+        "keyword": "wasting",
+        "code": "other",
+        "title": "Other specified disorders of muscles"
+      },
+      {
+        "keyword": "wasting",
+        "code": "1982355687",
+        "title": "Amyotrophic lateral sclerosis"
+      },
+      {
+        "keyword": "wasting",
+        "code": "1201187093",
+        "title": "Severe <em class='found'>wasting</em> in infants, children or adolescents"
+      },
+      {
+        "keyword": "wasting",
+        "code": "other",
+        "title": "Other specified secondary myopathies"
+      },
+      {
+        "keyword": "wasting",
+        "code": "other",
+        "title": "Other specified renal tubular function disorders"
+      },
+      {
+        "keyword": "wasting",
+        "code": "133673893",
+        "title": "<em class='found'>Wasting</em> in infants, children or adolescents"
+      },
+      {
+        "keyword": "wasting",
+        "code": "392405182",
+        "title": "Intellectual developmental disorder due to nutritional deficiency"
+      },
+      {
+        "keyword": "wasting",
+        "code": "1663264387",
+        "title": "Moderate <em class='found'>wasting</em> in infants, children or adolescents"
+      },
+      {
+        "keyword": "wasting",
+        "code": "other",
+        "title": "Other specified disorders of kidney or ureter"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SP21 (AAB-5)",
+    "ayush_term": "Atony disorder (TM2)",
+    "keywords": [
+      "atony",
+      "disorder",
+      "characterised",
+      "atony",
+      "flaccidity"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "atony",
+        "code": "396345176",
+        "title": "<em class='found'>Atonia</em>"
+      },
+      {
+        "keyword": "atony",
+        "code": "1830491492",
+        "title": "Congenital hypotonia"
+      },
+      {
+        "keyword": "atony",
+        "code": "1073291850",
+        "title": "Other uterine inertia"
+      },
+      {
+        "keyword": "atony",
+        "code": "other",
+        "title": "Other specified diseases of oesophagus"
+      },
+      {
+        "keyword": "atony",
+        "code": "590198069",
+        "title": "Neuromuscular dysfunction of bladder, not elsewhere classified"
+      },
+      {
+        "keyword": "atony",
+        "code": "311599160",
+        "title": "Generalised <em class='found'>atonic</em> seizure"
+      },
+      {
+        "keyword": "atony",
+        "code": "567494041",
+        "title": "Functional constipation"
+      },
+      {
+        "keyword": "atony",
+        "code": "1381950999",
+        "title": "Absent or diminished bladder sensation associated with pelvic organ prolapse"
+      },
+      {
+        "keyword": "atony",
+        "code": "1616929118",
+        "title": "Functional dyspepsia"
+      },
+      {
+        "keyword": "atony",
+        "code": "879898051",
+        "title": "Acute dilatation of stomach"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-6",
+    "ayush_term": "facial paralysis (due only to vātadōṣa)",
+    "keywords": [
+      "facial",
+      "paralysis",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "facial",
+        "code": "1815308480",
+        "title": "Periorificial dermatitis"
+      },
+      {
+        "keyword": "facial",
+        "code": "2004402146",
+        "title": "Bell palsy"
+      },
+      {
+        "keyword": "facial",
+        "code": "11389088",
+        "title": "<em class='found'>Facial</em> clefts"
+      },
+      {
+        "keyword": "facial",
+        "code": "unspecified",
+        "title": "Disorders of <em class='found'>facial</em> nerve, unspecified"
+      },
+      {
+        "keyword": "facial",
+        "code": "371736844",
+        "title": "<em class='found'>Facial</em> asymmetry"
+      },
+      {
+        "keyword": "facial",
+        "code": "2128966315",
+        "title": "Specific vision dysfunctions"
+      },
+      {
+        "keyword": "facial",
+        "code": "968129184",
+        "title": "Injury to <em class='found'>face</em>, not elsewhere classified"
+      },
+      {
+        "keyword": "facial",
+        "code": "other",
+        "title": "Other specified disorders of <em class='found'>facial</em> nerve"
+      },
+      {
+        "keyword": "facial",
+        "code": "other",
+        "title": "Other specified syndromes with multiple structural anomalies, not of environmental origin"
+      },
+      {
+        "keyword": "facial",
+        "code": "1405405864",
+        "title": "Headache, not elsewhere classified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SM1P (AAB-7)",
+    "ayush_term": "Ageusia disorder (TM2)",
+    "keywords": [
+      "ageusia",
+      "disorder",
+      "characterised",
+      "loss",
+      "taste"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "ageusia",
+        "code": "1320493037",
+        "title": "Dysgeusia"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-8",
+    "ayush_term": "tinnitus (due only to vātadōṣa)",
+    "keywords": [
+      "tinnitus",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "tinnitus",
+        "code": "1089305710",
+        "title": "<em class='found'>Tinnitus</em>"
+      },
+      {
+        "keyword": "only",
+        "code": "1592700242",
+        "title": "Injury of muscles or tendons of unspecified body region"
+      },
+      {
+        "keyword": "only",
+        "code": "537070421",
+        "title": "Testicular hypofunction"
+      },
+      {
+        "keyword": "only",
+        "code": "2098842366",
+        "title": "Light menstrual bleeding"
+      },
+      {
+        "keyword": "only",
+        "code": "662157487",
+        "title": "Femoral agenesis or hypoplasia"
+      },
+      {
+        "keyword": "only",
+        "code": "other",
+        "title": "Other specified general examination or investigation of persons without complaint or reported diagnosis"
+      },
+      {
+        "keyword": "only",
+        "code": "1060981106",
+        "title": "Dystrophic epidermolysis bullosa"
+      },
+      {
+        "keyword": "only",
+        "code": "1726108634",
+        "title": "Unicornuate uterus"
+      },
+      {
+        "keyword": "only",
+        "code": "1517691500",
+        "title": "Enamel fracture"
+      },
+      {
+        "keyword": "only",
+        "code": "1159570489",
+        "title": "Atrioventricular septal defect with communication at the atrial level <em class='found'>only</em>"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-9",
+    "ayush_term": "insomnia (due only to vātadōṣa)",
+    "keywords": [
+      "insomnia",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "insomnia",
+        "code": "unspecified",
+        "title": "<em class='found'>Insomnia</em> disorders, unspecified"
+      },
+      {
+        "keyword": "insomnia",
+        "code": "1832877760",
+        "title": "Short-term <em class='found'>insomnia</em>"
+      },
+      {
+        "keyword": "insomnia",
+        "code": "323148092",
+        "title": "Chronic <em class='found'>insomnia</em>"
+      },
+      {
+        "keyword": "insomnia",
+        "code": "669154658",
+        "title": "Fatal familial <em class='found'>insomnia</em>"
+      },
+      {
+        "keyword": "insomnia",
+        "code": "1206955889",
+        "title": "Dementia due to prion disease"
+      },
+      {
+        "keyword": "only",
+        "code": "1592700242",
+        "title": "Injury of muscles or tendons of unspecified body region"
+      },
+      {
+        "keyword": "only",
+        "code": "537070421",
+        "title": "Testicular hypofunction"
+      },
+      {
+        "keyword": "only",
+        "code": "2098842366",
+        "title": "Light menstrual bleeding"
+      },
+      {
+        "keyword": "only",
+        "code": "662157487",
+        "title": "Femoral agenesis or hypoplasia"
+      },
+      {
+        "keyword": "only",
+        "code": "other",
+        "title": "Other specified general examination or investigation of persons without complaint or reported diagnosis"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-10",
+    "ayush_term": "tearing pain of eye (due only to vātadōṣa)",
+    "keywords": [
+      "tearing",
+      "pain",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "tearing",
+        "code": "1611503766",
+        "title": "Epiphora"
+      },
+      {
+        "keyword": "tearing",
+        "code": "other",
+        "title": "Other specified perforation of oesophagus"
+      },
+      {
+        "keyword": "tearing",
+        "code": "289098014",
+        "title": "Minor laceration of abdominal aorta"
+      },
+      {
+        "keyword": "tearing",
+        "code": "unspecified",
+        "title": "Disorders of lacrimal gland, unspecified"
+      },
+      {
+        "keyword": "tearing",
+        "code": "other",
+        "title": "Other specified injury of pancreas"
+      },
+      {
+        "keyword": "tearing",
+        "code": "1047428204",
+        "title": "Tentorial <em class='found'>tear</em> due to birth injury"
+      },
+      {
+        "keyword": "tearing",
+        "code": "1422142995",
+        "title": "Open wound involving larynx"
+      },
+      {
+        "keyword": "tearing",
+        "code": "1841070931",
+        "title": "Open wound involving trachea"
+      },
+      {
+        "keyword": "tearing",
+        "code": "149202273",
+        "title": "Injury of mesentery"
+      },
+      {
+        "keyword": "tearing",
+        "code": "1021748143",
+        "title": "Dislocation or strain or sprain of unspecified body region"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-11",
+    "ayush_term": "ptosis of eye ball (due only to vātadōṣa)",
+    "keywords": [
+      "ptosis",
+      "ball",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "ptosis",
+        "code": "unspecified",
+        "title": "Blepharoptosis, unspecified"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "1561844189",
+        "title": "Congenital <em class='found'>ptosis</em>"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "other",
+        "title": "Other specified disorders of kidney or ureter"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "unspecified",
+        "title": "Diseases of liver, unspecified"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "1922553285",
+        "title": "Gastroptosis"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "other",
+        "title": "Other specified acquired disorders of spleen"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "583527617",
+        "title": "Blepharochalasis"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "1150073195",
+        "title": "Mechanical <em class='found'>ptosis</em> of eyelid"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "1433019392",
+        "title": "Paralytic <em class='found'>ptosis</em> of eyelid"
+      },
+      {
+        "keyword": "ptosis",
+        "code": "807528854",
+        "title": "Myogenic <em class='found'>ptosis</em> of eyelid"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-12",
+    "ayush_term": "piercing type of eye pain (due only to vātadōṣa)",
+    "keywords": [
+      "piercing",
+      "type",
+      "pain",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "piercing",
+        "code": "189059931",
+        "title": "Perforation or protrusion by device, as mode of injury or harm"
+      },
+      {
+        "keyword": "piercing",
+        "code": "other",
+        "title": "Other specified intentional self-harm by being cut or <em class='found'>pierced</em> by sharp object"
+      },
+      {
+        "keyword": "piercing",
+        "code": "unspecified",
+        "title": "Intracranial injury, unspecified"
+      },
+      {
+        "keyword": "piercing",
+        "code": "1582268268",
+        "title": "Contact with health services for ear <em class='found'>piercing</em>"
+      },
+      {
+        "keyword": "piercing",
+        "code": "617091887",
+        "title": "Contact with health services for <em class='found'>piercing</em> of body site other than ear"
+      },
+      {
+        "keyword": "piercing",
+        "code": "495283515",
+        "title": "Unintentionally cut or <em class='found'>pierced</em> by sharp object"
+      },
+      {
+        "keyword": "piercing",
+        "code": "246083132",
+        "title": "Unintentionally cut or <em class='found'>pierced</em> by sharp glass"
+      },
+      {
+        "keyword": "piercing",
+        "code": "1394940192",
+        "title": "Unintentionally cut or <em class='found'>pierced</em> by other or unspecified sharp object"
+      },
+      {
+        "keyword": "piercing",
+        "code": "477080478",
+        "title": "Unintentionally cut or <em class='found'>pierced</em> by archery objects"
+      },
+      {
+        "keyword": "piercing",
+        "code": "584733800",
+        "title": "Cut or <em class='found'>pierced</em> by sharp glass of undetermined intent"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-13",
+    "ayush_term": "borborygmus (due only to vātadōṣa)",
+    "keywords": [
+      "borborygmus",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "only",
+        "code": "1592700242",
+        "title": "Injury of muscles or tendons of unspecified body region"
+      },
+      {
+        "keyword": "only",
+        "code": "537070421",
+        "title": "Testicular hypofunction"
+      },
+      {
+        "keyword": "only",
+        "code": "2098842366",
+        "title": "Light menstrual bleeding"
+      },
+      {
+        "keyword": "only",
+        "code": "662157487",
+        "title": "Femoral agenesis or hypoplasia"
+      },
+      {
+        "keyword": "only",
+        "code": "other",
+        "title": "Other specified general examination or investigation of persons without complaint or reported diagnosis"
+      },
+      {
+        "keyword": "only",
+        "code": "1060981106",
+        "title": "Dystrophic epidermolysis bullosa"
+      },
+      {
+        "keyword": "only",
+        "code": "1726108634",
+        "title": "Unicornuate uterus"
+      },
+      {
+        "keyword": "only",
+        "code": "1517691500",
+        "title": "Enamel fracture"
+      },
+      {
+        "keyword": "only",
+        "code": "1159570489",
+        "title": "Atrioventricular septal defect with communication at the atrial level <em class='found'>only</em>"
+      },
+      {
+        "keyword": "only",
+        "code": "983550510",
+        "title": "Respiratory tuberculosis, confirmed"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-14",
+    "ayush_term": "clonic convulsion (due only to vātadōṣa)",
+    "keywords": [
+      "clonic",
+      "convulsion",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "clonic",
+        "code": "338178896",
+        "title": "Convulsive status epilepticus"
+      },
+      {
+        "keyword": "clonic",
+        "code": "other",
+        "title": "Other specified type of seizure"
+      },
+      {
+        "keyword": "clonic",
+        "code": "1091709256",
+        "title": "Generalised tonic-<em class='found'>clonic</em> seizure"
+      },
+      {
+        "keyword": "clonic",
+        "code": "353312397",
+        "title": "Hemifacial spasm"
+      },
+      {
+        "keyword": "clonic",
+        "code": "other",
+        "title": "Other specified genetic epileptic syndromes with variable age of onset"
+      },
+      {
+        "keyword": "convulsion",
+        "code": "unspecified",
+        "title": "Type of seizure, unspecified"
+      },
+      {
+        "keyword": "convulsion",
+        "code": "other",
+        "title": "Other specified abnormal involuntary movements"
+      },
+      {
+        "keyword": "convulsion",
+        "code": "2083324835",
+        "title": "Neonatal seizures"
+      },
+      {
+        "keyword": "convulsion",
+        "code": "unspecified",
+        "title": "Febrile seizures, unspecified"
+      },
+      {
+        "keyword": "convulsion",
+        "code": "338178896",
+        "title": "<em class='found'>Convulsive</em> status epilepticus"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SK84 (AAB-15)",
+    "ayush_term": "Dysacousia disorder (TM2)",
+    "keywords": [
+      "dysacousia",
+      "disorder",
+      "characterised",
+      "intolerance",
+      "loud"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "dysacousia",
+        "code": "other",
+        "title": "Other specified disorders of ear, not elsewhere classified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-16",
+    "ayush_term": "feeling of abdomen as if enveloped by a cloth (due only to vātadōṣa)",
+    "keywords": [
+      "feeling",
+      "abdomen",
+      "enveloped",
+      "cloth",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "feeling",
+        "code": "487481744",
+        "title": "<em class='found'>Feelings</em> of guilt"
+      },
+      {
+        "keyword": "feeling",
+        "code": "253124068",
+        "title": "Depersonalization-derealization disorder"
+      },
+      {
+        "keyword": "feeling",
+        "code": "1093742821",
+        "title": "Depressed mood"
+      },
+      {
+        "keyword": "feeling",
+        "code": "742767859",
+        "title": "Plugged <em class='found'>feeling</em> ear"
+      },
+      {
+        "keyword": "feeling",
+        "code": "1841264793",
+        "title": "<em class='found'>Feeling</em> ill"
+      },
+      {
+        "keyword": "feeling",
+        "code": "1085073291",
+        "title": "<em class='found'>Feeling</em> of incomplete bladder emptying"
+      },
+      {
+        "keyword": "feeling",
+        "code": "496629459",
+        "title": "Restlessness"
+      },
+      {
+        "keyword": "abdomen",
+        "code": "245796173",
+        "title": "Acute <em class='found'>abdomen</em>"
+      },
+      {
+        "keyword": "abdomen",
+        "code": "1396448570",
+        "title": "<em class='found'>Abdominal</em> pregnancy"
+      },
+      {
+        "keyword": "abdomen",
+        "code": "unspecified",
+        "title": "Ascites, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-17",
+    "ayush_term": "obstipation (due only to vātadōṣa)",
+    "keywords": [
+      "obstipation",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "obstipation",
+        "code": "502284069",
+        "title": "Constipation"
+      },
+      {
+        "keyword": "only",
+        "code": "1592700242",
+        "title": "Injury of muscles or tendons of unspecified body region"
+      },
+      {
+        "keyword": "only",
+        "code": "537070421",
+        "title": "Testicular hypofunction"
+      },
+      {
+        "keyword": "only",
+        "code": "2098842366",
+        "title": "Light menstrual bleeding"
+      },
+      {
+        "keyword": "only",
+        "code": "662157487",
+        "title": "Femoral agenesis or hypoplasia"
+      },
+      {
+        "keyword": "only",
+        "code": "other",
+        "title": "Other specified general examination or investigation of persons without complaint or reported diagnosis"
+      },
+      {
+        "keyword": "only",
+        "code": "1060981106",
+        "title": "Dystrophic epidermolysis bullosa"
+      },
+      {
+        "keyword": "only",
+        "code": "1726108634",
+        "title": "Unicornuate uterus"
+      },
+      {
+        "keyword": "only",
+        "code": "1517691500",
+        "title": "Enamel fracture"
+      },
+      {
+        "keyword": "only",
+        "code": "1159570489",
+        "title": "Atrioventricular septal defect with communication at the atrial level <em class='found'>only</em>"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-18",
+    "ayush_term": "stiff thigh (due only to vātadōṣa)",
+    "keywords": [
+      "stiff",
+      "thigh",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "stiff",
+        "code": "1948266223",
+        "title": "<em class='found'>Stiffness</em> of joint"
+      },
+      {
+        "keyword": "stiff",
+        "code": "496011112",
+        "title": "Paraneoplastic or autoimmune disorders of the central nervous system, brain or spinal cord"
+      },
+      {
+        "keyword": "stiff",
+        "code": "872242568",
+        "title": "Torticollis"
+      },
+      {
+        "keyword": "stiff",
+        "code": "other",
+        "title": "Other specified fibromatous disorders of skin or soft tissue"
+      },
+      {
+        "keyword": "stiff",
+        "code": "unspecified",
+        "title": "Spinal pain, unspecified"
+      },
+      {
+        "keyword": "stiff",
+        "code": "other",
+        "title": "Other specified conditions with disorders of intellectual development as a relevant clinical feature"
+      },
+      {
+        "keyword": "stiff",
+        "code": "1197556759",
+        "title": "Acute whiplash associated disorder with complaint of neck pain, <em class='found'>stiffness</em> or tenderness only"
+      },
+      {
+        "keyword": "thigh",
+        "code": "731197957",
+        "title": "Acquired unequal limb length"
+      },
+      {
+        "keyword": "thigh",
+        "code": "other",
+        "title": "Other specified superficial injury of hip or <em class='found'>thigh</em>"
+      },
+      {
+        "keyword": "thigh",
+        "code": "53260422",
+        "title": "Abrasion of <em class='found'>thigh</em>"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-19",
+    "ayush_term": "thigh fatigue (due only to vātadōṣa)",
+    "keywords": [
+      "thigh",
+      "fatigue",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "thigh",
+        "code": "731197957",
+        "title": "Acquired unequal limb length"
+      },
+      {
+        "keyword": "thigh",
+        "code": "other",
+        "title": "Other specified superficial injury of hip or <em class='found'>thigh</em>"
+      },
+      {
+        "keyword": "thigh",
+        "code": "53260422",
+        "title": "Abrasion of <em class='found'>thigh</em>"
+      },
+      {
+        "keyword": "thigh",
+        "code": "662157487",
+        "title": "Femoral agenesis or hypoplasia"
+      },
+      {
+        "keyword": "thigh",
+        "code": "unspecified",
+        "title": "Injuries to the hip or <em class='found'>thigh</em>, unspecified"
+      },
+      {
+        "keyword": "thigh",
+        "code": "1871441061",
+        "title": "Contusion of <em class='found'>thigh</em>"
+      },
+      {
+        "keyword": "thigh",
+        "code": "unspecified",
+        "title": "Fracture of femur, unspecified"
+      },
+      {
+        "keyword": "thigh",
+        "code": "unspecified",
+        "title": "Injury of unspecified nerve at hip or <em class='found'>thigh</em> level"
+      },
+      {
+        "keyword": "thigh",
+        "code": "other",
+        "title": "Other specified open wound of hip or <em class='found'>thigh</em>"
+      },
+      {
+        "keyword": "thigh",
+        "code": "unspecified",
+        "title": "Disorders of muscles, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-20",
+    "ayush_term": "monoplegia (due only to vātadōṣa)",
+    "keywords": [
+      "monoplegia",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "monoplegia",
+        "code": "other",
+        "title": "Other specified spastic cerebral palsy"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "other",
+        "title": "Other specified paralytic symptoms"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "unspecified",
+        "title": "<em class='found'>Monoplegia</em> of lower extremity, unspecified"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "unspecified",
+        "title": "<em class='found'>Monoplegia</em> of upper extremity, unspecified"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "1873247529",
+        "title": "Symptomatic late neurosyphilis"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "122391296",
+        "title": "Flaccid <em class='found'>monoplegia</em> of lower extremity"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "1718614123",
+        "title": "Flaccid <em class='found'>monoplegia</em> of upper extremity"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "1572730333",
+        "title": "Spastic <em class='found'>monoplegia</em> of lower extremity"
+      },
+      {
+        "keyword": "monoplegia",
+        "code": "1914238947",
+        "title": "Spastic <em class='found'>monoplegia</em> of upper extremity"
+      },
+      {
+        "keyword": "only",
+        "code": "1592700242",
+        "title": "Injury of muscles or tendons of unspecified body region"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-21",
+    "ayush_term": "cleft lip (due only to vātadōṣa)",
+    "keywords": [
+      "cleft",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "cleft",
+        "code": "2113355045",
+        "title": "Overgrowth syndromes"
+      },
+      {
+        "keyword": "cleft",
+        "code": "other",
+        "title": "Other specified age-related cataract"
+      },
+      {
+        "keyword": "cleft",
+        "code": "1406855248",
+        "title": "Split foot"
+      },
+      {
+        "keyword": "cleft",
+        "code": "11389088",
+        "title": "Facial <em class='found'>clefts</em>"
+      },
+      {
+        "keyword": "cleft",
+        "code": "1763981614",
+        "title": "Structural developmental anomalies of sternum"
+      },
+      {
+        "keyword": "cleft",
+        "code": "unspecified",
+        "title": "<em class='found'>Cleft</em> lip, unspecified"
+      },
+      {
+        "keyword": "cleft",
+        "code": "other",
+        "title": "Other specified structural developmental anomalies of mouth or tongue"
+      },
+      {
+        "keyword": "cleft",
+        "code": "unspecified",
+        "title": "<em class='found'>Cleft</em> palate, unspecified"
+      },
+      {
+        "keyword": "cleft",
+        "code": "1552972259",
+        "title": "Coloboma of iris"
+      },
+      {
+        "keyword": "cleft",
+        "code": "684398038",
+        "title": "<em class='found'>Cleft</em> uvula"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SL02 (AAB-22)",
+    "ayush_term": "Hoarseness of voice disorder (TM2)",
+    "keywords": [
+      "hoarseness",
+      "voice",
+      "disorder",
+      "characterised",
+      "change"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "hoarseness",
+        "code": "741286458",
+        "title": "<em class='found'>Hoarseness</em>"
+      },
+      {
+        "keyword": "hoarseness",
+        "code": "403896648",
+        "title": "Charcot-Marie-Tooth disease 2 axonal"
+      },
+      {
+        "keyword": "voice",
+        "code": "unspecified",
+        "title": "<em class='found'>Voice</em> disturbances, unspecified"
+      },
+      {
+        "keyword": "voice",
+        "code": "1385858385",
+        "title": "Aphonia"
+      },
+      {
+        "keyword": "voice",
+        "code": "other",
+        "title": "Other specified <em class='found'>voice</em> disturbances"
+      },
+      {
+        "keyword": "voice",
+        "code": "unspecified",
+        "title": "Speech or language disturbances, unspecified"
+      },
+      {
+        "keyword": "voice",
+        "code": "other",
+        "title": "Other specified symptoms or signs involving speech, language or <em class='found'>voice</em>"
+      },
+      {
+        "keyword": "voice",
+        "code": "other",
+        "title": "Other specified symptoms, signs or clinical findings of speech, language or <em class='found'>voice</em>"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-23",
+    "ayush_term": "earache/otalgia (due only to vātadōṣa)",
+    "keywords": [
+      "earache",
+      "otalgia",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "earache",
+        "code": "962492793",
+        "title": "Otalgia"
+      },
+      {
+        "keyword": "otalgia",
+        "code": "962492793",
+        "title": "<em class='found'>Otalgia</em>"
+      },
+      {
+        "keyword": "otalgia",
+        "code": "204637746",
+        "title": "<em class='found'>Otalgia</em> or effusion of ear"
+      },
+      {
+        "keyword": "only",
+        "code": "1592700242",
+        "title": "Injury of muscles or tendons of unspecified body region"
+      },
+      {
+        "keyword": "only",
+        "code": "537070421",
+        "title": "Testicular hypofunction"
+      },
+      {
+        "keyword": "only",
+        "code": "2098842366",
+        "title": "Light menstrual bleeding"
+      },
+      {
+        "keyword": "only",
+        "code": "662157487",
+        "title": "Femoral agenesis or hypoplasia"
+      },
+      {
+        "keyword": "only",
+        "code": "other",
+        "title": "Other specified general examination or investigation of persons without complaint or reported diagnosis"
+      },
+      {
+        "keyword": "only",
+        "code": "1060981106",
+        "title": "Dystrophic epidermolysis bullosa"
+      },
+      {
+        "keyword": "only",
+        "code": "1726108634",
+        "title": "Unicornuate uterus"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-24",
+    "ayush_term": "tremor (due only to vātadōṣa)",
+    "keywords": [
+      "tremor",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "tremor",
+        "code": "other",
+        "title": "Other specified disorders associated with <em class='found'>tremor</em>"
+      },
+      {
+        "keyword": "tremor",
+        "code": "288547754",
+        "title": "Functional <em class='found'>tremor</em>"
+      },
+      {
+        "keyword": "tremor",
+        "code": "151911082",
+        "title": "Intention <em class='found'>tremor</em>"
+      },
+      {
+        "keyword": "tremor",
+        "code": "1036027657",
+        "title": "Essential <em class='found'>tremor</em> or related <em class='found'>tremors</em>"
+      },
+      {
+        "keyword": "tremor",
+        "code": "unspecified",
+        "title": "Disorders associated with <em class='found'>tremor</em>, unspecified"
+      },
+      {
+        "keyword": "tremor",
+        "code": "154193612",
+        "title": "Rest <em class='found'>tremor</em>"
+      },
+      {
+        "keyword": "tremor",
+        "code": "775627756",
+        "title": "<em class='found'>Tremor</em> due to metabolic disorders"
+      },
+      {
+        "keyword": "tremor",
+        "code": "40194311",
+        "title": "<em class='found'>Tremor</em> due to drug withdrawal"
+      },
+      {
+        "keyword": "tremor",
+        "code": "unspecified",
+        "title": "<em class='found'>Tremor</em> due to multiple sclerosis"
+      },
+      {
+        "keyword": "tremor",
+        "code": "1442995018",
+        "title": "<em class='found'>Tremor</em> due to stroke"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-25 (SM1Y)",
+    "ayush_term": "Feeling of astringent taste disorder (TM2) ⇒",
+    "keywords": [
+      "feeling",
+      "astringent",
+      "taste",
+      "disorder"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "feeling",
+        "code": "487481744",
+        "title": "<em class='found'>Feelings</em> of guilt"
+      },
+      {
+        "keyword": "feeling",
+        "code": "253124068",
+        "title": "Depersonalization-derealization disorder"
+      },
+      {
+        "keyword": "feeling",
+        "code": "1093742821",
+        "title": "Depressed mood"
+      },
+      {
+        "keyword": "feeling",
+        "code": "742767859",
+        "title": "Plugged <em class='found'>feeling</em> ear"
+      },
+      {
+        "keyword": "feeling",
+        "code": "1841264793",
+        "title": "<em class='found'>Feeling</em> ill"
+      },
+      {
+        "keyword": "feeling",
+        "code": "1085073291",
+        "title": "<em class='found'>Feeling</em> of incomplete bladder emptying"
+      },
+      {
+        "keyword": "feeling",
+        "code": "496629459",
+        "title": "Restlessness"
+      },
+      {
+        "keyword": "astringent",
+        "code": "1868408442",
+        "title": "Harmful effects of drugs, medicaments or biological substances, not elsewhere classified"
+      },
+      {
+        "keyword": "astringent",
+        "code": "799356470",
+        "title": "Unintentional exposure to or harmful effects of other or unspecified drug, medicament or biological substance"
+      },
+      {
+        "keyword": "astringent",
+        "code": "1593715151",
+        "title": "Intentional self-harm by exposure to other or unspecified drug, medicament or biological substance"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SP97 (AAB-26)",
+    "ayush_term": "Severe fatigue disorder (TM2)",
+    "keywords": [
+      "severe",
+      "fatigue",
+      "disorder",
+      "characterised",
+      "feeling"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "severe",
+        "code": "other",
+        "title": "Other specified injuries of spine or trunk, level unspecified"
+      },
+      {
+        "keyword": "severe",
+        "code": "40156192",
+        "title": "<em class='found'>Severe</em> personality disorder"
+      },
+      {
+        "keyword": "severe",
+        "code": "unspecified",
+        "title": "Personality disorder, <em class='found'>severity</em> unspecified"
+      },
+      {
+        "keyword": "severe",
+        "code": "other",
+        "title": "Other specified injuries of arm, level unspecified"
+      },
+      {
+        "keyword": "severe",
+        "code": "unspecified",
+        "title": "Traumatic amputation of ankle or foot, unspecified"
+      },
+      {
+        "keyword": "severe",
+        "code": "32216920",
+        "title": "Traumatic amputation of hand at metacarpal level"
+      },
+      {
+        "keyword": "severe",
+        "code": "174878056",
+        "title": "Traumatic amputation of other single finger"
+      },
+      {
+        "keyword": "severe",
+        "code": "unspecified",
+        "title": "Traumatic amputation of two or more fingers alone, unspecified"
+      },
+      {
+        "keyword": "severe",
+        "code": "507000791",
+        "title": "Other injuries of leg, level unspecified"
+      },
+      {
+        "keyword": "severe",
+        "code": "479404771",
+        "title": "<em class='found'>Severe</em> pre-eclampsia"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SN41 (AAB-27)",
+    "ayush_term": "Discoloration of body disorder (TM2)",
+    "keywords": [
+      "discoloration",
+      "body",
+      "disorder",
+      "characterised",
+      "discoloration"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "discoloration",
+        "code": "144124957",
+        "title": "Abnormal skin pigmentation"
+      },
+      {
+        "keyword": "discoloration",
+        "code": "51680510",
+        "title": "Abnormal sputum"
+      },
+      {
+        "keyword": "discoloration",
+        "code": "430383563",
+        "title": "Symptom or complaint of the mouth, tongue or lip"
+      },
+      {
+        "keyword": "discoloration",
+        "code": "unspecified",
+        "title": "Acquired abnormalities of nail colour, unspecified"
+      },
+      {
+        "keyword": "discoloration",
+        "code": "810545508",
+        "title": "Pigmentary abnormalities of skin due to drug"
+      },
+      {
+        "keyword": "discoloration",
+        "code": "1561314208",
+        "title": "Fluoride related opacities or lesions"
+      },
+      {
+        "keyword": "body",
+        "code": "other",
+        "title": "Other specified injuries of spine or trunk, level unspecified"
+      },
+      {
+        "keyword": "body",
+        "code": "unspecified",
+        "title": "Cachexia, unspecified"
+      },
+      {
+        "keyword": "body",
+        "code": "2091156678",
+        "title": "Lewy <em class='found'>body</em> disease"
+      },
+      {
+        "keyword": "body",
+        "code": "unspecified",
+        "title": "Unspecified injury to unspecified part of trunk, limb or <em class='found'>body</em> region"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-28",
+    "ayush_term": "kyphosis/captocormia (due only to vātadōṣa)",
+    "keywords": [
+      "kyphosis",
+      "captocormia",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "kyphosis",
+        "code": "1244444785",
+        "title": "<em class='found'>Kyphosis</em>"
+      },
+      {
+        "keyword": "kyphosis",
+        "code": "other",
+        "title": "Other specified structural developmental anomalies of spine"
+      },
+      {
+        "keyword": "kyphosis",
+        "code": "1038405279",
+        "title": "Post radiation <em class='found'>kyphosis</em>"
+      },
+      {
+        "keyword": "kyphosis",
+        "code": "1487864587",
+        "title": "Postlaminectomy <em class='found'>kyphosis</em>"
+      },
+      {
+        "keyword": "kyphosis",
+        "code": "292641586",
+        "title": "Disorders of protein N-glycosylation"
+      },
+      {
+        "keyword": "kyphosis",
+        "code": "other",
+        "title": "Other specified syndromes with multiple structural anomalies, not of environmental origin"
+      },
+      {
+        "keyword": "only",
+        "code": "1592700242",
+        "title": "Injury of muscles or tendons of unspecified body region"
+      },
+      {
+        "keyword": "only",
+        "code": "537070421",
+        "title": "Testicular hypofunction"
+      },
+      {
+        "keyword": "only",
+        "code": "2098842366",
+        "title": "Light menstrual bleeding"
+      },
+      {
+        "keyword": "only",
+        "code": "662157487",
+        "title": "Femoral agenesis or hypoplasia"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SP61 (AAB-29)",
+    "ayush_term": "Emaciation disorder (TM2)",
+    "keywords": [
+      "emaciation",
+      "disorder",
+      "characterised",
+      "sudden",
+      "gradual"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "emaciation",
+        "code": "1201187093",
+        "title": "Severe wasting in infants, children or adolescents"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "<em class='found'>Disorders</em> of muscles, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Arthropathies, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Unspecified viral infection of unspecified site"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the musculoskeletal system or connective tissue, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Personality <em class='found'>disorder</em>, severity unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the circulatory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "1181425418",
+        "title": "Abnormal reflex"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the respiratory system, unspecified"
+      },
+      {
+        "keyword": "disorder",
+        "code": "unspecified",
+        "title": "Diseases of the immune system, unspecified"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SN4C (AAB-30)",
+    "ayush_term": "Scaling of scalp and forehead skin disorder (TM2)",
+    "keywords": [
+      "scaling",
+      "scalp",
+      "forehead",
+      "skin",
+      "disorder"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "scaling",
+        "code": "944540491",
+        "title": "Changes in skin texture"
+      },
+      {
+        "keyword": "scaling",
+        "code": "other",
+        "title": "Other specified disorders of mitochondrial oxidative phosphorylation"
+      },
+      {
+        "keyword": "scaling",
+        "code": "785218967",
+        "title": "Chronic <em class='found'>scaling</em> or hyperkeratotic skin disorder"
+      },
+      {
+        "keyword": "scaling",
+        "code": "1328725971",
+        "title": "Coma"
+      },
+      {
+        "keyword": "scaling",
+        "code": "1840975159",
+        "title": "Glasgow Coma <em class='found'>Scale</em>, eyes opening, never"
+      },
+      {
+        "keyword": "scaling",
+        "code": "1488767299",
+        "title": "Glasgow Coma <em class='found'>Scale</em>, eyes opening, to pressure"
+      },
+      {
+        "keyword": "scaling",
+        "code": "1720573192",
+        "title": "Glasgow Coma <em class='found'>Scale</em>, eyes opening, spontaneously"
+      },
+      {
+        "keyword": "scaling",
+        "code": "1401559410",
+        "title": "Glasgow Coma <em class='found'>Scale</em>, eyes opening, to sound"
+      },
+      {
+        "keyword": "scaling",
+        "code": "1170477290",
+        "title": "Glasgow Coma <em class='found'>Scale</em>, eyes opening, not testable"
+      },
+      {
+        "keyword": "scalp",
+        "code": "570444145",
+        "title": "Laceration of <em class='found'>scalp</em>"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-31",
+    "ayush_term": "lameness (unilateral) (due only to vātadōṣa)",
+    "keywords": [
+      "lameness",
+      "unilateral",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "unilateral",
+        "code": "other",
+        "title": "Other specified structural developmental anomalies of eyelids"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "921320354",
+        "title": "Renal dysplasia"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "674070950",
+        "title": "Ocular laceration without prolapse or loss of intraocular tissue, <em class='found'>unilateral</em>"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "other",
+        "title": "Other specified renal agenesis or other reduction defects of kidney"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "1419324219",
+        "title": "Apodia"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "1290880184",
+        "title": "Congenital entropion"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "134836096",
+        "title": "Agenesis of lung"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "1428065029",
+        "title": "Acheiria"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "683319223",
+        "title": "Renal agenesis"
+      },
+      {
+        "keyword": "unilateral",
+        "code": "682019515",
+        "title": "Acquired absence of limb"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-32",
+    "ayush_term": "foetal distress/foetal death (due only to vātadōṣa)",
+    "keywords": [
+      "foetal",
+      "distress",
+      "foetal",
+      "death",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "foetal",
+        "code": "unspecified",
+        "title": "Developmental anomalies, unspecified"
+      },
+      {
+        "keyword": "foetal",
+        "code": "unspecified",
+        "title": "Intrauterine hypoxia, unspecified"
+      },
+      {
+        "keyword": "foetal",
+        "code": "418601307",
+        "title": "Hereditary persistence of <em class='found'>fetal</em> haemoglobin"
+      },
+      {
+        "keyword": "foetal",
+        "code": "346808536",
+        "title": "Persistent pulmonary hypertension of the newborn"
+      },
+      {
+        "keyword": "foetal",
+        "code": "unspecified",
+        "title": "Maternal care for malpresentation of <em class='found'>fetus</em>, unspecified"
+      },
+      {
+        "keyword": "foetal",
+        "code": "unspecified",
+        "title": "Unspecified time of <em class='found'>fetal</em> death, cause not specified"
+      },
+      {
+        "keyword": "foetal",
+        "code": "unspecified",
+        "title": "Multiple developmental anomalies or syndromes, unspecified"
+      },
+      {
+        "keyword": "foetal",
+        "code": "unspecified",
+        "title": "Infections of the <em class='found'>fetus</em> or newborn, unspecified"
+      },
+      {
+        "keyword": "foetal",
+        "code": "other",
+        "title": "<em class='found'>Fetus</em> or newborn affected or suspected to be affected by other specified complications of labour or delivery"
+      },
+      {
+        "keyword": "foetal",
+        "code": "1757957844",
+        "title": "Maternal care for compound presentation"
+      }
+    ]
+  },
+  {
+    "ayush_code": "SP45 (AAB-33)",
+    "ayush_term": "Cervical spondylosis disorder (TM2)",
+    "keywords": [
+      "cervical",
+      "spondylosis",
+      "disorder",
+      "characterised",
+      "pain"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "cervical",
+        "code": "1433247301",
+        "title": "<em class='found'>Cervicitis</em>"
+      },
+      {
+        "keyword": "cervical",
+        "code": "1399753101",
+        "title": "Noninflammatory disorders of cervix uteri"
+      },
+      {
+        "keyword": "cervical",
+        "code": "other",
+        "title": "Other specified conditions associated with the spine"
+      },
+      {
+        "keyword": "cervical",
+        "code": "786106375",
+        "title": "Acute <em class='found'>cervicitis</em>"
+      },
+      {
+        "keyword": "cervical",
+        "code": "490003542",
+        "title": "Chronic <em class='found'>cervicitis</em>"
+      },
+      {
+        "keyword": "cervical",
+        "code": "2067117185",
+        "title": "Erosion or ectropion of cervix uteri"
+      },
+      {
+        "keyword": "cervical",
+        "code": "other",
+        "title": "Other specified ectopic pregnancy"
+      },
+      {
+        "keyword": "cervical",
+        "code": "511605013",
+        "title": "Low grade squamous intraepithelial lesion of cervix uteri"
+      },
+      {
+        "keyword": "cervical",
+        "code": "741581315",
+        "title": "Stricture or stenosis of cervix uteri"
+      },
+      {
+        "keyword": "cervical",
+        "code": "other",
+        "title": "Other specified acquired abnormalities of cervix uteri"
+      }
+    ]
+  },
+  {
+    "ayush_code": "AAB-34",
+    "ayush_term": "rectal prolapse (due only to vātadōṣa)",
+    "keywords": [
+      "rectal",
+      "prolapse",
+      "only"
+    ],
+    "icd_matches": [
+      {
+        "keyword": "rectal",
+        "code": "1955750400",
+        "title": "Stenosis of the <em class='found'>rectum</em>"
+      },
+      {
+        "keyword": "rectal",
+        "code": "771220582",
+        "title": "<em class='found'>Rectal</em> fistula"
+      },
+      {
+        "keyword": "rectal",
+        "code": "111073628",
+        "title": "Laceration of <em class='found'>rectum</em>"
+      },
+      {
+        "keyword": "rectal",
+        "code": "1210937823",
+        "title": "Neoplasms of unknown behaviour of <em class='found'>rectum</em>"
+      },
+      {
+        "keyword": "rectal",
+        "code": "771220582",
+        "title": "<em class='found'>Rectal</em> dilatation"
+      },
+      {
+        "keyword": "rectal",
+        "code": "231914102",
+        "title": "<em class='found'>Rectal</em> prolapse"
+      },
+      {
+        "keyword": "rectal",
+        "code": "unspecified",
+        "title": "Polyp of large intestine, unspecified"
+      },
+      {
+        "keyword": "rectal",
+        "code": "other",
+        "title": "Other specified structural developmental anomalies of anal canal"
+      },
+      {
+        "keyword": "rectal",
+        "code": "1700649456",
+        "title": "Carcinoma in situ of <em class='found'>rectum</em>"
+      },
+      {
+        "keyword": "rectal",
+        "code": "unspecified",
+        "title": "Injury of <em class='found'>rectum</em>, unspecified"
+      }
+    ]
+  }
+]

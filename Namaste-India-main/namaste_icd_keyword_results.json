@@ -1,0 +1,259 @@
+[
+  {
+    "ayush_code": "AYU",
+    "ayush_term": "diagnostic conditions",
+    "keywords": [
+      "diagnostic conditions"
+    ],
+    "icd_mapping": {
+      "diagnostic conditions": []
+    }
+  },
+  {
+    "ayush_code": "DIS",
+    "ayush_term": "disease/disorder",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "A",
+    "ayush_term": "derangement of dōṣa",
+    "keywords": [
+      "derangement of dōṣa"
+    ],
+    "icd_mapping": {
+      "derangement of dōṣa": []
+    }
+  },
+  {
+    "ayush_code": "AA",
+    "ayush_term": "disorders due to vāta",
+    "keywords": [
+      "due disorders"
+    ],
+    "icd_mapping": {
+      "due disorders": []
+    }
+  },
+  {
+    "ayush_code": "AAA",
+    "ayush_term": "morbid state of dōṣa",
+    "keywords": [
+      "state of dōṣa",
+      "morbid state"
+    ],
+    "icd_mapping": {
+      "state of dōṣa": [],
+      "morbid state": []
+    }
+  },
+  {
+    "ayush_code": "SR11 (AAA-1)",
+    "ayush_term": "Accumulation of Vata pattern (TM2)",
+    "keywords": [
+      "accumulation of pattern",
+      "impaired movements",
+      "fullness of abdomen",
+      "fullness to factors",
+      "increase of vāta",
+      "designated site",
+      "moderate level"
+    ],
+    "icd_mapping": {
+      "accumulation of pattern": [],
+      "impaired movements": [],
+      "fullness of abdomen": [],
+      "fullness to factors": [],
+      "increase of vāta": [],
+      "designated site": [],
+      "moderate level": []
+    }
+  },
+  {
+    "ayush_code": "SR12 (AAA-2)",
+    "ayush_term": "Aggravation of vata pattern (TM2)",
+    "keywords": [
+      "hoarseness of voice",
+      "discoloration of body",
+      "blackish discoloration",
+      "parts of body",
+      "various parts",
+      "desire for warmth",
+      "reduced strength",
+      "physical strength",
+      "hard stools",
+      "increase of functions",
+      "marked increase",
+      "consequent ramifications",
+      "physiological ramifications"
+    ],
+    "icd_mapping": {
+      "hoarseness of voice": [],
+      "discoloration of body": [],
+      "blackish discoloration": [],
+      "parts of body": [],
+      "various parts": [],
+      "desire for warmth": [],
+      "reduced strength": [],
+      "physical strength": [],
+      "hard stools": [],
+      "increase of functions": [],
+      "marked increase": [],
+      "consequent ramifications": [],
+      "physiological ramifications": []
+    }
+  },
+  {
+    "ayush_code": "SR10  (AAA-2.1)",
+    "ayush_term": "Vitiation of vāta pattern (TM2)",
+    "keywords": [
+      "vitiation of pattern",
+      "abdominal pain",
+      "increased movements",
+      "movements in abdomen",
+      "gaseous movements",
+      "designated site",
+      "cause morbidity",
+      "certain morbidity"
+    ],
+    "icd_mapping": {
+      "vitiation of pattern": [],
+      "abdominal pain": [],
+      "increased movements": [],
+      "movements in abdomen": [],
+      "gaseous movements": [],
+      "designated site": [],
+      "cause morbidity": [],
+      "certain morbidity": []
+    }
+  },
+  {
+    "ayush_code": "AAA-2.2",
+    "ayush_term": "vitiated prāṇavāyu",
+    "keywords": [
+      "vitiated prāṇavāyu",
+      "difficult breathing",
+      "impairment of sense",
+      "facial paralysis"
+    ],
+    "icd_mapping": {
+      "vitiated prāṇavāyu": [],
+      "difficult breathing": [],
+      "impairment of sense": [],
+      "facial paralysis": []
+    }
+  },
+  {
+    "ayush_code": "AAA-2.3",
+    "ayush_term": "vitiated udānavāyu",
+    "keywords": [
+      "vitiated udānavāyu",
+      "lowering voice",
+      "mental disturbance",
+      "diseases of body",
+      "diseases above collar",
+      "diseases above diseases",
+      "jatrūrdhvarōga diseases",
+      "diseases of head"
+    ],
+    "icd_mapping": {
+      "vitiated udānavāyu": [],
+      "lowering voice": [],
+      "mental disturbance": [],
+      "diseases of body": [],
+      "diseases above collar": [],
+      "diseases above diseases": [],
+      "jatrūrdhvarōga diseases": [],
+      "diseases of head": []
+    }
+  },
+  {
+    "ayush_code": "AAA-2.4",
+    "ayush_term": "vitiated vyānavāyu",
+    "keywords": [
+      "vitiated vyānavāyu",
+      "decrease in semen",
+      "lack of energy",
+      "diminution of strength",
+      "physical strength",
+      "type of pain",
+      "pricking type",
+      "numbness of parts",
+      "spreading erysipelas",
+      "rōga diseases",
+      "affecting body",
+      "whole body"
+    ],
+    "icd_mapping": {
+      "vitiated vyānavāyu": [],
+      "decrease in semen": [],
+      "lack of energy": [],
+      "diminution of strength": [],
+      "physical strength": [],
+      "type of pain": [],
+      "pricking type": [],
+      "numbness of parts": [],
+      "spreading erysipelas": [],
+      "rōga diseases": [],
+      "affecting body": [],
+      "whole body": []
+    }
+  },
+  {
+    "ayush_code": "AAA-2.5",
+    "ayush_term": "vitiated samānavāyu",
+    "keywords": [
+      "vitiated samānavāyu",
+      "enlargment in lump",
+      "palpable enlargment",
+      "glandular enlargment",
+      "abdominal lump",
+      "diminution of agni",
+      "digestive power",
+      "pain in abdomen",
+      "colicky pain",
+      "derangement of agni",
+      "having origin",
+      "diseases in āmāśaya",
+      "having origin"
+    ],
+    "icd_mapping": {
+      "vitiated samānavāyu": [],
+      "enlargment in lump": [],
+      "palpable enlargment": [],
+      "glandular enlargment": [],
+      "abdominal lump": [],
+      "diminution of agni": [],
+      "digestive power": [],
+      "pain in abdomen": [],
+      "colicky pain": [],
+      "derangement of agni": [],
+      "having origin": [],
+      "diseases in āmāśaya": []
+    }
+  },
+  {
+    "ayush_code": "AAA-2.6",
+    "ayush_term": "vitiated apānavāyu",
+    "keywords": [
+      "vitiated apānavāyu",
+      "diseases of pakvāśaya",
+      "disorders of system",
+      "mūtra system",
+      "urinary system",
+      "śukrapradōṣaḥ disorders",
+      "disorders of semen",
+      "rectal prolapse"
+    ],
+    "icd_mapping": {
+      "vitiated apānavāyu": [],
+      "diseases of pakvāśaya": [],
+      "disorders of system": [],
+      "mūtra system": [],
+      "urinary system": [],
+      "śukrapradōṣaḥ disorders": [],
+      "disorders of semen": [],
+      "rectal prolapse": []
+    }
+  }
+]

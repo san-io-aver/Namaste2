@@ -1,0 +1,774 @@
+[
+  {
+    "ayush_code": "SID",
+    "short_definition_translation": "Siddha",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "DIS",
+    "short_definition_translation": "Disorder",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "A",
+    "short_definition_translation": "Metabolic disorders",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "AA",
+    "short_definition_translation": "Hepatic disease",
+    "definition": "-",
+    "keywords": [
+      "hepatic disease"
+    ],
+    "icd_mapping": {
+      "hepatic disease": []
+    }
+  },
+  {
+    "ayush_code": "AAA",
+    "short_definition_translation": "Hepatic disease classified under vali humour",
+    "definition": "-",
+    "keywords": [
+      "hepatic disease"
+    ],
+    "icd_mapping": {
+      "hepatic disease": []
+    }
+  },
+  {
+    "ayush_code": "AAA1.1",
+    "short_definition_translation": "Hepatomegaly due to vali, if chronic leads to anaemia",
+    "definition": "It is characterized by fever, emaciation, blackish discoloration of the body, abdominal, engorged veins, lymph node enlargement abdomen, neck, chest and inguinal region, decreased blood volume, pallor and peripheral edema leading to fatal. It is explaine",
+    "keywords": [
+      "discoloration of body",
+      "blackish discoloration",
+      "engorged veins",
+      "inguinal region",
+      "decreased volume"
+    ],
+    "icd_mapping": {
+      "discoloration of body": [],
+      "blackish discoloration": [],
+      "engorged veins": [],
+      "inguinal region": [],
+      "decreased volume": []
+    }
+  },
+  {
+    "ayush_code": "AAB",
+    "short_definition_translation": "Hepatic disease classified under azhal humour",
+    "definition": "-",
+    "keywords": [
+      "hepatic disease"
+    ],
+    "icd_mapping": {
+      "hepatic disease": []
+    }
+  },
+  {
+    "ayush_code": "AAB1.1",
+    "short_definition_translation": "Hepatomegaly due to azhal, if chronic leads to ascites",
+    "definition": "It is characterized by full blown icterus, bitter taste, bilious vomiting, shrunken face, peripheral oedema and pallor. It is explained by increased Aẕal influencing iyam and vali. Among the seven Uṭaṟtātukkaḷ Cāram, Cennīr, Ūṉ and Koẕuppu gets affect",
+    "keywords": [
+      "full icterus",
+      "blown icterus",
+      "bitter taste",
+      "bilious vomiting",
+      "shrunken face",
+      "peripheral oedema",
+      "increased aẕal",
+      "uṭaṟtātukkaḷ cāram"
+    ],
+    "icd_mapping": {
+      "full icterus": [],
+      "blown icterus": [],
+      "bitter taste": [],
+      "bilious vomiting": [],
+      "shrunken face": [],
+      "peripheral oedema": [],
+      "increased aẕal": [],
+      "uṭaṟtātukkaḷ cāram": []
+    }
+  },
+  {
+    "ayush_code": "AAC",
+    "short_definition_translation": "Hepatic disease classified under iya humour",
+    "definition": "-",
+    "keywords": [
+      "hepatic disease"
+    ],
+    "icd_mapping": {
+      "hepatic disease": []
+    }
+  },
+  {
+    "ayush_code": "AAC1",
+    "short_definition_translation": "Hepatomegaly due to aiyam, and nodular liver on palpation",
+    "definition": "It is characterised by massive hepatomegaly with nodules, fever,vomiting, headache, oliguria, jaundice, anasarca, pallor followed by ascites. It is explained by increased Aẕal, vali ( vyanan,samanan,abanan,udanan) influencing iyam . Among the seven Uṭaṟ",
+    "keywords": [
+      "liver on palpation",
+      "nodular liver",
+      "massive hepatomegaly",
+      "increased aẕal"
+    ],
+    "icd_mapping": {
+      "liver on palpation": [],
+      "nodular liver": [],
+      "massive hepatomegaly": [],
+      "increased aẕal": []
+    }
+  },
+  {
+    "ayush_code": "AB",
+    "short_definition_translation": "Jaundice",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ABA",
+    "short_definition_translation": "Jaundice classified under vali humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ABA1.1",
+    "short_definition_translation": "Jaundice caused by increased by vali",
+    "definition": "It is characterised by dyspepsia, peripheral oedema, emaciation of the body and eyes, diminished vision malaise, loss of appetite and sleep. It is explained by increased vali (vyanan ) influencing Aẕal. Among the seven Uṭaṟtātukkaḷ,Cāram and seneer gets",
+    "keywords": [
+      "peripheral oedema",
+      "emaciation of body",
+      "diminished malaise",
+      "loss of appetite",
+      "influencing aẕal"
+    ],
+    "icd_mapping": {
+      "peripheral oedema": [],
+      "emaciation of body": [],
+      "diminished malaise": [],
+      "loss of appetite": [],
+      "influencing aẕal": []
+    }
+  },
+  {
+    "ayush_code": "ABA1.2",
+    "short_definition_translation": "Jaundice with dysentery",
+    "definition": "It is characterised by heaviness of the body, fatigue, yellowish discoloration of urine, evening sweating, redness of the eyes, flagging like an garland, sleeps in a standing position as peacock, passes stools as in dysentery. It is explained by increased",
+    "keywords": [
+      "jaundice with dysentery",
+      "heaviness of body",
+      "discoloration of urine",
+      "yellowish discoloration",
+      "redness of eyes",
+      "sleeps in position",
+      "position as peacock",
+      "standing position",
+      "passes stools"
+    ],
+    "icd_mapping": {
+      "jaundice with dysentery": [],
+      "heaviness of body": [],
+      "discoloration of urine": [],
+      "yellowish discoloration": [],
+      "redness of eyes": [],
+      "sleeps in position": [],
+      "position as peacock": [],
+      "standing position": [],
+      "passes stools": []
+    }
+  },
+  {
+    "ayush_code": "ABA1.3",
+    "short_definition_translation": "Jaundice due to increased vali and aiyam",
+    "definition": "This is characterised by dyspepsia,Pallor of eyes & tongue,dyspnoea on exertion,clubbing of fingers,cough.This can be explained by deranged vali influences iyam affects samanan,udanan,vyanan. Among the seven udal thathukkal saram to seneer is affected.",
+    "keywords": [
+      "due jaundice",
+      "increased vali",
+      "dyspnoea on exertion",
+      "deranged influences",
+      "udal thathukkal"
+    ],
+    "icd_mapping": {
+      "due jaundice": [],
+      "increased vali": [],
+      "dyspnoea on exertion": [],
+      "deranged influences": [],
+      "udal thathukkal": []
+    }
+  },
+  {
+    "ayush_code": "ABB",
+    "short_definition_translation": "Jaundice classified under azhal Humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ABB1.1",
+    "short_definition_translation": "Jaundice caused by increased azhal",
+    "definition": "It is characterised by dryness of the skin, insomnia, dyspepsia, generalised bodyache, diarrhoea, borborygmus and weakness of extremities. It is explained by increased Aẕal influences iyam, increased vali ( abanan ,vyanan ).Among the seven Uṭaṟtātukkaḷ C",
+    "keywords": [
+      "increased azhal",
+      "dryness of skin",
+      "weakness of extremities",
+      "increased aẕal"
+    ],
+    "icd_mapping": {
+      "increased azhal": [],
+      "dryness of skin": [],
+      "weakness of extremities": [],
+      "increased aẕal": []
+    }
+  },
+  {
+    "ayush_code": "ABB1.2",
+    "short_definition_translation": "Jaundice caused by increased azhal aiyam",
+    "definition": "It is characterised by yellowish discoloration of the body, vomiting, headache, dysentery like milk, dyspepsia, anasarca and pallor of extremities.It is explained by increased Aẕal and iyam causing increased vali( vyanan). Among the seven Uṭaṟtātukkaḷ C",
+    "keywords": [
+      "increased aiyam",
+      "discoloration of body",
+      "yellowish discoloration",
+      "dysentery like milk",
+      "increased aẕal"
+    ],
+    "icd_mapping": {
+      "increased aiyam": [],
+      "discoloration of body": [],
+      "yellowish discoloration": [],
+      "dysentery like milk": [],
+      "increased aẕal": []
+    }
+  },
+  {
+    "ayush_code": "ABB1.3",
+    "short_definition_translation": "Jaundice with anasarca",
+    "definition": "It is characterised by anasarca, mucus secretion in eyes, unctuous sweating and numbness . It is explained by increased Aẕal influencing Iyam and vali (vyanan). Among the seven Uṭaṟtātukkaḷ Cāram and seneer gets affected.",
+    "keywords": [
+      "jaundice with anasarca",
+      "secretion in eyes",
+      "unctuous sweating",
+      "increased aẕal",
+      "uṭaṟtātukkaḷ cāram"
+    ],
+    "icd_mapping": {
+      "jaundice with anasarca": [],
+      "secretion in eyes": [],
+      "unctuous sweating": [],
+      "increased aẕal": [],
+      "uṭaṟtātukkaḷ cāram": []
+    }
+  },
+  {
+    "ayush_code": "ABB1.4",
+    "short_definition_translation": "Jaundice with gait distutbances and night blindness",
+    "definition": "It is characterised by shortening of both upper and lower limbs, difficulty in walking, passing blue coloured faeces, dysuria, burning micturition, tasteless, dimness of vision in the evening, blackish discoloration of the body. It is explained by decreas",
+    "keywords": [
+      "jaundice with distutbances",
+      "shortening of limbs",
+      "upper limbs",
+      "passing faeces",
+      "blue faeces",
+      "coloured faeces",
+      "burning micturition",
+      "dimness of vision",
+      "dimness in evening",
+      "discoloration of body",
+      "blackish discoloration"
+    ],
+    "icd_mapping": {
+      "jaundice with distutbances": [],
+      "shortening of limbs": [],
+      "upper limbs": [],
+      "passing faeces": [],
+      "blue faeces": [],
+      "coloured faeces": [],
+      "burning micturition": [],
+      "dimness of vision": [],
+      "dimness in evening": [],
+      "discoloration of body": [],
+      "blackish discoloration": []
+    }
+  },
+  {
+    "ayush_code": "ABB1.5",
+    "short_definition_translation": "Jaundice with male sterility",
+    "definition": "It is characterised by yellowish discoloration of urine, anasarca, yellowish discoloration of face, hands, feet and uvula, weight loss, depression, dyspnoea, impotence and constipation. It can be explained by deranged Aẕal influencing vali,affects vyanan,",
+    "keywords": [
+      "jaundice with sterility",
+      "male sterility",
+      "discoloration of urine",
+      "yellowish discoloration",
+      "discoloration of face",
+      "yellowish discoloration",
+      "deranged aẕal",
+      "influencing vali",
+      "affects vyanan"
+    ],
+    "icd_mapping": {
+      "jaundice with sterility": [],
+      "male sterility": [],
+      "discoloration of urine": [],
+      "yellowish discoloration": [],
+      "discoloration of face": [],
+      "deranged aẕal": [],
+      "influencing vali": [],
+      "affects vyanan": []
+    }
+  },
+  {
+    "ayush_code": "ABB1.6",
+    "short_definition_translation": "Jaundice with urethritis",
+    "definition": "It is characterised by yellowish discoloration of urine, greenish hue as that of a bonduc nut of eyes and eyebrows, dysuria and dyspepsia and increased body heat.It is explained by increased Aẕal and iyam and decreased vali (vyanan,abanan). Among the s",
+    "keywords": [
+      "jaundice with urethritis",
+      "discoloration of urine",
+      "yellowish discoloration",
+      "greenish hue",
+      "nut of eyes",
+      "increased body",
+      "increased aẕal"
+    ],
+    "icd_mapping": {
+      "jaundice with urethritis": [],
+      "discoloration of urine": [],
+      "yellowish discoloration": [],
+      "greenish hue": [],
+      "nut of eyes": [],
+      "increased body": [],
+      "increased aẕal": []
+    }
+  },
+  {
+    "ayush_code": "ABB1.7",
+    "short_definition_translation": "Jaundice with cardiac dysfunction",
+    "definition": "It is characterised by yellowish hue in uvula, tongue, saliva becomes yellowish hue, cardiac dysfunction, malaise, decreased and concentrated urine, pallor of nails, emaciation followed by fever, It is explained by increased Aẕal and iyam and vali (udanan",
+    "keywords": [
+      "jaundice with dysfunction",
+      "cardiac dysfunction",
+      "hue in uvula",
+      "yellowish hue",
+      "yellowish hue",
+      "cardiac dysfunction",
+      "concentrated urine",
+      "increased aẕal"
+    ],
+    "icd_mapping": {
+      "jaundice with dysfunction": [],
+      "cardiac dysfunction": [],
+      "hue in uvula": [],
+      "yellowish hue": [],
+      "concentrated urine": [],
+      "increased aẕal": []
+    }
+  },
+  {
+    "ayush_code": "ABC",
+    "short_definition_translation": "Jaundice classified under aiyam humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ABC1.1",
+    "short_definition_translation": "Jaundice due to aiyam",
+    "definition": "It is characterised by generalised icterus, continuous cough, sweating in the forehead, difficulty in walking, giddiness on intake of betelnut, dyspnoea on exertion, rigor, heaviness of the chest. It is explained by increased iyam , Aẕal followed by vali",
+    "keywords": [
+      "generalised icterus",
+      "continuous cough",
+      "giddiness on intake",
+      "dyspnoea on exertion",
+      "heaviness of chest",
+      "increased iyam"
+    ],
+    "icd_mapping": {
+      "generalised icterus": [],
+      "continuous cough": [],
+      "giddiness on intake": [],
+      "dyspnoea on exertion": [],
+      "heaviness of chest": [],
+      "increased iyam": []
+    }
+  },
+  {
+    "ayush_code": "ABC1.2",
+    "short_definition_translation": "Jaundice with dysentery",
+    "definition": "This is characterised by pallor of eyes, greenish hue in the eyes, yellowish discoloration of urine and broth-like consistency.Abdominal pain precedes before vomitting at the time of digestion of food. Anosmia, frequent wheeze , dyspnoea and cough, sleeps",
+    "keywords": [
+      "jaundice with dysentery",
+      "pallor of eyes",
+      "hue in eyes",
+      "discoloration of urine",
+      "yellowish discoloration",
+      "like precedes",
+      "consistency.abdominal precedes",
+      "time of digestion",
+      "digestion of food",
+      "frequent wheeze"
+    ],
+    "icd_mapping": {
+      "jaundice with dysentery": [],
+      "pallor of eyes": [],
+      "hue in eyes": [],
+      "discoloration of urine": [],
+      "yellowish discoloration": [],
+      "like precedes": [],
+      "consistency.abdominal precedes": [],
+      "time of digestion": [],
+      "digestion of food": [],
+      "frequent wheeze": []
+    }
+  },
+  {
+    "ayush_code": "ABD",
+    "short_definition_translation": "-",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ABD1.1",
+    "short_definition_translation": "Jaundice due to mukuttram",
+    "definition": "This is characterised by burning sensation all over the body,malaise,frequent cough,bodyache,sour taste in the tongue, rigor,distention of lower abdomen.This can be explained by deranged mukkutram affects vyanan,udanan.Among the seven udal thathukkal sara",
+    "keywords": [
+      "due jaundice",
+      "burning sensation",
+      "frequent cough",
+      "taste in tongue",
+      "sour taste",
+      "affects vyanan",
+      "udal thathukkal",
+      "udanan.among sara"
+    ],
+    "icd_mapping": {
+      "due jaundice": [],
+      "burning sensation": [],
+      "frequent cough": [],
+      "taste in tongue": [],
+      "sour taste": [],
+      "affects vyanan": [],
+      "udal thathukkal": [],
+      "udanan.among sara": []
+    }
+  },
+  {
+    "ayush_code": "AC",
+    "short_definition_translation": "Spleen disease",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ACA",
+    "short_definition_translation": "Spleen disease classified under vali humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ACA1.1",
+    "short_definition_translation": "Spleenomegaly due to vali, if chronic leads to ascites",
+    "definition": "It is characterized by enlargement of abdomen, engorged veins over the abdomen with greenish hue, dislike to eat, bitter taste in the tongue, frequent fever, blackish discoloration of face or whole body, borborygmus, muscle wasting in extremities, constip",
+    "keywords": [
+      "enlargement of abdomen",
+      "engorged veins",
+      "abdomen with hue",
+      "greenish hue",
+      "taste in tongue",
+      "bitter taste",
+      "frequent fever",
+      "discoloration of face",
+      "blackish discoloration",
+      "whole body"
+    ],
+    "icd_mapping": {
+      "enlargement of abdomen": [],
+      "engorged veins": [],
+      "abdomen with hue": [],
+      "greenish hue": [],
+      "taste in tongue": [],
+      "bitter taste": [],
+      "frequent fever": [],
+      "discoloration of face": [],
+      "blackish discoloration": [],
+      "whole body": []
+    }
+  },
+  {
+    "ayush_code": "ACB",
+    "short_definition_translation": "Spleen disease classified under azhal humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ACB1.1",
+    "short_definition_translation": "Spleenomegaly due to azhal with massive enlargement",
+    "definition": "It is characterized by icterus, spleenomegaly, hypersalivation, bitter taste in the tongue, hatred towards food, bilious vomiting, diarrhoea and frequent giddiness. It is explained by increased Aẕal and vali (udanan,vyanan,abanan). Among the seven Uṭaṟtā",
+    "keywords": [
+      "azhal with enlargement",
+      "massive enlargement",
+      "taste in tongue",
+      "bitter taste",
+      "hatred towards food",
+      "bilious vomiting",
+      "frequent giddiness",
+      "increased aẕal"
+    ],
+    "icd_mapping": {
+      "azhal with enlargement": [],
+      "massive enlargement": [],
+      "taste in tongue": [],
+      "bitter taste": [],
+      "hatred towards food": [],
+      "bilious vomiting": [],
+      "frequent giddiness": [],
+      "increased aẕal": []
+    }
+  },
+  {
+    "ayush_code": "ACC",
+    "short_definition_translation": "Spleen disease classified under aiyam humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ACC1.1",
+    "short_definition_translation": "Spleenomegaly due to aiyam with intermittent fever",
+    "definition": "It is characterized by malaise, pallor, peripheral oedema.Engorged veins and varicose veins.If chronic,intermittent fever,bedridden,emaciation ,decreased blood volume and fatal. This can be explained by deranged Iyam influences Aẕal affects vyanan,abanan",
+    "keywords": [
+      "intermittent fever",
+      "peripheral veins",
+      "oedema.engorged veins",
+      "chronic veins",
+      "intermittent fever",
+      "decreased volume",
+      "deranged aẕal",
+      "affects vyanan"
+    ],
+    "icd_mapping": {
+      "intermittent fever": [],
+      "peripheral veins": [],
+      "oedema.engorged veins": [],
+      "chronic veins": [],
+      "decreased volume": [],
+      "deranged aẕal": [],
+      "affects vyanan": []
+    }
+  },
+  {
+    "ayush_code": "ACD",
+    "short_definition_translation": "Spleen disease classified under mukkutram humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "ACD1.1",
+    "short_definition_translation": "Spleenomegaly due to mukuttram,may be fatal",
+    "definition": "It is characterized by signs and symptoms of vali, Aẕal and iya manneeral noi, massive spleenomegaly, health deteriorates leading to sudden death. It is explained by increased vali, Aẕal and iyam . Among the seven Uṭaṟtātukkaḷ Cāram, Cennīr, Ūṉ ,Koẕup",
+    "keywords": [
+      "signs of vali",
+      "sudden death",
+      "increased vali",
+      "uṭaṟtātukkaḷ cāram"
+    ],
+    "icd_mapping": {
+      "signs of vali": [],
+      "sudden death": [],
+      "increased vali": [],
+      "uṭaṟtātukkaḷ cāram": []
+    }
+  },
+  {
+    "ayush_code": "AD",
+    "short_definition_translation": "Thirst disease",
+    "definition": "-",
+    "keywords": [
+      "thirst disease"
+    ],
+    "icd_mapping": {
+      "thirst disease": []
+    }
+  },
+  {
+    "ayush_code": "ADA",
+    "short_definition_translation": "Thirst disease classified under vali humour",
+    "definition": "-",
+    "keywords": [
+      "thirst disease"
+    ],
+    "icd_mapping": {
+      "thirst disease": []
+    }
+  },
+  {
+    "ayush_code": "ADA1.1",
+    "short_definition_translation": "Severe thirst due to vali",
+    "definition": "It is characterised by morbid thirst, blackish discoloration of the body, tasteless, deafness, increased sleepiness and decreased vigour. It is explained by increased vali ( udanan,vyanan ) and Aẕal. Among the seven Uṭaṟtātukkaḷ Cāram and seneer gets af",
+    "keywords": [
+      "severe thirst",
+      "due thirst",
+      "discoloration of body",
+      "blackish discoloration",
+      "increased sleepiness",
+      "decreased vigour",
+      "increased vali",
+      "uṭaṟtātukkaḷ cāram"
+    ],
+    "icd_mapping": {
+      "severe thirst": [],
+      "due thirst": [],
+      "discoloration of body": [],
+      "blackish discoloration": [],
+      "increased sleepiness": [],
+      "decreased vigour": [],
+      "increased vali": [],
+      "uṭaṟtātukkaḷ cāram": []
+    }
+  },
+  {
+    "ayush_code": "ADB",
+    "short_definition_translation": "Thirst disease classified under azhal humour",
+    "definition": "-",
+    "keywords": [
+      "thirst disease"
+    ],
+    "icd_mapping": {
+      "thirst disease": []
+    }
+  },
+  {
+    "ayush_code": "ADB1.1",
+    "short_definition_translation": "Thirst due to azhal",
+    "definition": "It is characterised by increased body temperature, dryness of tongue, pricking pain and redness in uvula,palate.throat and tongue, burning sensation of tongue. It is explained by increased Aẕal and vali (udanan,vyanan). Among the seven Uṭaṟtātukkaḷ Cāra",
+    "keywords": [
+      "increased temperature",
+      "dryness of tongue",
+      "pricking pain",
+      "pain in uvula",
+      "sensation of tongue",
+      "burning sensation",
+      "increased aẕal",
+      "uṭaṟtātukkaḷ cāra"
+    ],
+    "icd_mapping": {
+      "increased temperature": [],
+      "dryness of tongue": [],
+      "pricking pain": [],
+      "pain in uvula": [],
+      "sensation of tongue": [],
+      "burning sensation": [],
+      "increased aẕal": [],
+      "uṭaṟtātukkaḷ cāra": []
+    }
+  },
+  {
+    "ayush_code": "ADB1.2",
+    "short_definition_translation": "Thirst during conversion of Cāram to blood may lead to fatal",
+    "definition": "It is characterised by increased thirst, dryness of mouth due to haemorrhage, loss of intelligence and dyspnoea. It is explained by increased Aẕal, vali (udanan) and iyam. Among the seven Uṭaṟtātukkaḷ Cāram and Cennīr gets affected.",
+    "keywords": [
+      "dryness of mouth",
+      "dryness due haemorrhage",
+      "loss of intelligence",
+      "increased aẕal"
+    ],
+    "icd_mapping": {
+      "dryness of mouth": [],
+      "dryness due haemorrhage": [],
+      "loss of intelligence": [],
+      "increased aẕal": []
+    }
+  },
+  {
+    "ayush_code": "ADC",
+    "short_definition_translation": "Thirst disease classified under aiyam humour",
+    "definition": "-",
+    "keywords": [
+      "thirst disease"
+    ],
+    "icd_mapping": {
+      "thirst disease": []
+    }
+  },
+  {
+    "ayush_code": "ADC1.1",
+    "short_definition_translation": "Thirst due to aiyam",
+    "definition": "It is characterised by obstruction in the throat, sweet taste in the tongue, dyspepsia, anorexia and ageusia. It is explained by increased iyam and decreased Aẕal and vali ( udanan ). Among the seven Uṭaṟtātukkaḷ Cāram and seneer gets affected.",
+    "keywords": [
+      "obstruction in throat",
+      "taste in tongue",
+      "sweet taste",
+      "decreased aẕal",
+      "uṭaṟtātukkaḷ cāram"
+    ],
+    "icd_mapping": {
+      "obstruction in throat": [],
+      "taste in tongue": [],
+      "sweet taste": [],
+      "decreased aẕal": [],
+      "uṭaṟtātukkaḷ cāram": []
+    }
+  },
+  {
+    "ayush_code": "ADC1.2",
+    "short_definition_translation": "Thirst due to dyspepsia.",
+    "definition": "This is characterised by thirst due to consumption of increased sweet,salt,easily indigestible food during any illness or after a long walk . This can be explained by deranged Iyam influences Aẕal affects udanan. Among the seven Uṭaṟtātukkaḷ,Cāram to s",
+    "keywords": [
+      "long walk"
+    ],
+    "icd_mapping": {
+      "long walk": []
+    }
+  },
+  {
+    "ayush_code": "ADD",
+    "short_definition_translation": "Thirst disease classified under mukkutram humour",
+    "definition": "-",
+    "keywords": [
+      "thirst disease"
+    ],
+    "icd_mapping": {
+      "thirst disease": []
+    }
+  },
+  {
+    "ayush_code": "ADD1.1",
+    "short_definition_translation": "Thirst in mukkuttram conditions",
+    "definition": "It is characterised by fever, sanni, diabetes and dyspnoea with bad prognosis. It is explained by increase of vali, Aẕal and iyam. Among the Uṭaṟtātukkaḷ Cāram, Cennīr, Ūṉ , Koẕuppu, Eṉpu, Mūḷai and sukkilam gets affected.",
+    "keywords": [
+      "dyspnoea with prognosis",
+      "bad prognosis",
+      "increase of vali",
+      "uṭaṟtātukkaḷ cāram"
+    ],
+    "icd_mapping": {
+      "dyspnoea with prognosis": [],
+      "bad prognosis": [],
+      "increase of vali": [],
+      "uṭaṟtātukkaḷ cāram": []
+    }
+  },
+  {
+    "ayush_code": "AE",
+    "short_definition_translation": "Anasarca",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  },
+  {
+    "ayush_code": "AEA",
+    "short_definition_translation": "Anasarca classified under vali humour",
+    "definition": "-",
+    "keywords": [],
+    "icd_mapping": {}
+  }
+]

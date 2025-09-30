@@ -1,0 +1,8 @@
+fhir.resources
+requests
+pandas
+fastapi
+uvicorn
+sentence-transformers
+rapidfuzz
+

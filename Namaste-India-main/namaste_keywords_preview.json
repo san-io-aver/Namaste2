@@ -1,0 +1,593 @@
+[
+  {
+    "ayush_code": "AYU",
+    "ayush_term": "diagnostic conditions",
+    "keywords": [
+      "diagnostic",
+      "conditions"
+    ]
+  },
+  {
+    "ayush_code": "DIS",
+    "ayush_term": "disease/disorder",
+    "keywords": [
+      "disease",
+      "disorder"
+    ]
+  },
+  {
+    "ayush_code": "A",
+    "ayush_term": "derangement of dōṣa",
+    "keywords": [
+      "derangement"
+    ]
+  },
+  {
+    "ayush_code": "AA",
+    "ayush_term": "disorders due to vāta",
+    "keywords": [
+      "disorders"
+    ]
+  },
+  {
+    "ayush_code": "AAA",
+    "ayush_term": "morbid state of dōṣa",
+    "keywords": [
+      "morbid",
+      "state"
+    ]
+  },
+  {
+    "ayush_code": "SR11 (AAA-1)",
+    "ayush_term": "Accumulation of Vata pattern (TM2)",
+    "keywords": [
+      "accumulation",
+      "vata",
+      "pattern",
+      "characterized",
+      "impaired",
+      "movements",
+      "fullness",
+      "abdomen",
+      "aversion",
+      "factors"
+    ]
+  },
+  {
+    "ayush_code": "SR12 (AAA-2)",
+    "ayush_term": "Aggravation of vata pattern (TM2)",
+    "keywords": [
+      "aggravation",
+      "vata",
+      "pattern",
+      "characterized",
+      "roughness",
+      "hoarseness",
+      "voice",
+      "emaciation",
+      "blackish",
+      "discoloration"
+    ]
+  },
+  {
+    "ayush_code": "SR10  (AAA-2.1)",
+    "ayush_term": "Vitiation of vāta pattern (TM2)",
+    "keywords": [
+      "vitiation",
+      "pattern",
+      "characterized",
+      "abdominal",
+      "pain",
+      "increased",
+      "gaseous",
+      "movements",
+      "abdomen",
+      "this"
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.2",
+    "ayush_term": "vitiated prāṇavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "hikk",
+      "hiccup",
+      "breathlessness",
+      "difficult",
+      "breathing",
+      "mupagh",
+      "impairment"
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.3",
+    "ayush_term": "vitiated udānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "choking",
+      "throat",
+      "stopping",
+      "lowering",
+      "voice",
+      "bhra",
+      "mental"
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.4",
+    "ayush_term": "vitiated vyānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "stvabhra",
+      "decrease",
+      "virility",
+      "semen",
+      "habhra",
+      "decrease",
+      "lack"
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.5",
+    "ayush_term": "vitiated samānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "gulma",
+      "palpable",
+      "glandular",
+      "enlargment",
+      "abdomen",
+      "abdominal",
+      "lump"
+    ]
+  },
+  {
+    "ayush_code": "AAA-2.6",
+    "ayush_term": "vitiated apānavāyu",
+    "keywords": [
+      "vitiated",
+      "disorder",
+      "characterized",
+      "pakv",
+      "rayar",
+      "diseases",
+      "pakv",
+      "traprad",
+      "disorders",
+      "urinary"
+    ]
+  },
+  {
+    "ayush_code": "SR13(AAA-3)",
+    "ayush_term": "Spreading of vata pattern (TM2)",
+    "keywords": [
+      "spreading",
+      "vata",
+      "pattern",
+      "characterized",
+      "abnormal",
+      "movements",
+      "abdominal",
+      "distension",
+      "gurgling",
+      "sound"
+    ]
+  },
+  {
+    "ayush_code": "SR14 (AAA-4)",
+    "ayush_term": "Depletion of vata pattern (TM2)",
+    "keywords": [
+      "depletion",
+      "vata",
+      "pattern",
+      "characterized",
+      "sluggishness",
+      "activities",
+      "reduced",
+      "talking",
+      "lack",
+      "interest"
+    ]
+  },
+  {
+    "ayush_code": "AAB",
+    "ayush_term": "diseases due only to vitiated vāta",
+    "keywords": [
+      "diseases",
+      "only",
+      "vitiated"
+    ]
+  },
+  {
+    "ayush_code": "SQ00 (AAB-1)",
+    "ayush_term": "Delirium disorder (TM2)",
+    "keywords": [
+      "delirium",
+      "disorder",
+      "characterised",
+      "irrelevant",
+      "irrational",
+      "talk",
+      "mental",
+      "confusion",
+      "this",
+      "explained"
+    ]
+  },
+  {
+    "ayush_code": "SQ05(AAB-2)",
+    "ayush_term": "Lack of concentration, confusion disorder (TM2)",
+    "keywords": [
+      "lack",
+      "concentration",
+      "confusion",
+      "disorder",
+      "characterised",
+      "difficulty",
+      "concentrate",
+      "fickleness",
+      "confusion",
+      "this"
+    ]
+  },
+  {
+    "ayush_code": "AAB-3 (SP9Y)",
+    "ayush_term": "Generalized body ache disorder (TM2) ⇒",
+    "keywords": [
+      "generalized",
+      "body",
+      "ache",
+      "disorder"
+    ]
+  },
+  {
+    "ayush_code": "AAB-4 (SP9Y)",
+    "ayush_term": "Wasting of body part(s) disorder (TM2) ⇒",
+    "keywords": [
+      "wasting",
+      "body",
+      "part",
+      "disorder"
+    ]
+  },
+  {
+    "ayush_code": "SP21 (AAB-5)",
+    "ayush_term": "Atony disorder (TM2)",
+    "keywords": [
+      "atony",
+      "disorder",
+      "characterised",
+      "atony",
+      "flaccidity",
+      "joints",
+      "muscles",
+      "body",
+      "parts",
+      "this"
+    ]
+  },
+  {
+    "ayush_code": "AAB-6",
+    "ayush_term": "facial paralysis (due only to vātadōṣa)",
+    "keywords": [
+      "facial",
+      "paralysis",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "SM1P (AAB-7)",
+    "ayush_term": "Ageusia disorder (TM2)",
+    "keywords": [
+      "ageusia",
+      "disorder",
+      "characterised",
+      "loss",
+      "taste",
+      "which",
+      "associated",
+      "loss",
+      "smell",
+      "anorexia"
+    ]
+  },
+  {
+    "ayush_code": "AAB-8",
+    "ayush_term": "tinnitus (due only to vātadōṣa)",
+    "keywords": [
+      "tinnitus",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-9",
+    "ayush_term": "insomnia (due only to vātadōṣa)",
+    "keywords": [
+      "insomnia",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-10",
+    "ayush_term": "tearing pain of eye (due only to vātadōṣa)",
+    "keywords": [
+      "tearing",
+      "pain",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-11",
+    "ayush_term": "ptosis of eye ball (due only to vātadōṣa)",
+    "keywords": [
+      "ptosis",
+      "ball",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-12",
+    "ayush_term": "piercing type of eye pain (due only to vātadōṣa)",
+    "keywords": [
+      "piercing",
+      "type",
+      "pain",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-13",
+    "ayush_term": "borborygmus (due only to vātadōṣa)",
+    "keywords": [
+      "borborygmus",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-14",
+    "ayush_term": "clonic convulsion (due only to vātadōṣa)",
+    "keywords": [
+      "clonic",
+      "convulsion",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "SK84 (AAB-15)",
+    "ayush_term": "Dysacousia disorder (TM2)",
+    "keywords": [
+      "dysacousia",
+      "disorder",
+      "characterised",
+      "intolerance",
+      "loud",
+      "sounds",
+      "this",
+      "explained",
+      "increased",
+      "vatadosha"
+    ]
+  },
+  {
+    "ayush_code": "AAB-16",
+    "ayush_term": "feeling of abdomen as if enveloped by a cloth (due only to vātadōṣa)",
+    "keywords": [
+      "feeling",
+      "abdomen",
+      "enveloped",
+      "cloth",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-17",
+    "ayush_term": "obstipation (due only to vātadōṣa)",
+    "keywords": [
+      "obstipation",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-18",
+    "ayush_term": "stiff thigh (due only to vātadōṣa)",
+    "keywords": [
+      "stiff",
+      "thigh",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-19",
+    "ayush_term": "thigh fatigue (due only to vātadōṣa)",
+    "keywords": [
+      "thigh",
+      "fatigue",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-20",
+    "ayush_term": "monoplegia (due only to vātadōṣa)",
+    "keywords": [
+      "monoplegia",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-21",
+    "ayush_term": "cleft lip (due only to vātadōṣa)",
+    "keywords": [
+      "cleft",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "SL02 (AAB-22)",
+    "ayush_term": "Hoarseness of voice disorder (TM2)",
+    "keywords": [
+      "hoarseness",
+      "voice",
+      "disorder",
+      "characterised",
+      "change",
+      "character",
+      "voice",
+      "making",
+      "harsh",
+      "husky"
+    ]
+  },
+  {
+    "ayush_code": "AAB-23",
+    "ayush_term": "earache/otalgia (due only to vātadōṣa)",
+    "keywords": [
+      "earache",
+      "otalgia",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-24",
+    "ayush_term": "tremor (due only to vātadōṣa)",
+    "keywords": [
+      "tremor",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-25 (SM1Y)",
+    "ayush_term": "Feeling of astringent taste disorder (TM2) ⇒",
+    "keywords": [
+      "feeling",
+      "astringent",
+      "taste",
+      "disorder"
+    ]
+  },
+  {
+    "ayush_code": "SP97 (AAB-26)",
+    "ayush_term": "Severe fatigue disorder (TM2)",
+    "keywords": [
+      "severe",
+      "fatigue",
+      "disorder",
+      "characterised",
+      "feeling",
+      "extreme",
+      "exhaustion",
+      "even",
+      "without",
+      "physical"
+    ]
+  },
+  {
+    "ayush_code": "SN41 (AAB-27)",
+    "ayush_term": "Discoloration of body disorder (TM2)",
+    "keywords": [
+      "discoloration",
+      "body",
+      "disorder",
+      "characterised",
+      "discoloration",
+      "pigmentation",
+      "skin",
+      "this",
+      "explained",
+      "increased"
+    ]
+  },
+  {
+    "ayush_code": "AAB-28",
+    "ayush_term": "kyphosis/captocormia (due only to vātadōṣa)",
+    "keywords": [
+      "kyphosis",
+      "captocormia",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "SP61 (AAB-29)",
+    "ayush_term": "Emaciation disorder (TM2)",
+    "keywords": [
+      "emaciation",
+      "disorder",
+      "characterised",
+      "sudden",
+      "gradual",
+      "loss",
+      "body",
+      "weight",
+      "loss",
+      "muscle"
+    ]
+  },
+  {
+    "ayush_code": "SN4C (AAB-30)",
+    "ayush_term": "Scaling of scalp and forehead skin disorder (TM2)",
+    "keywords": [
+      "scaling",
+      "scalp",
+      "forehead",
+      "skin",
+      "disorder",
+      "characterised",
+      "scaling",
+      "scalp",
+      "forehead",
+      "skin"
+    ]
+  },
+  {
+    "ayush_code": "AAB-31",
+    "ayush_term": "lameness (unilateral) (due only to vātadōṣa)",
+    "keywords": [
+      "lameness",
+      "unilateral",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "AAB-32",
+    "ayush_term": "foetal distress/foetal death (due only to vātadōṣa)",
+    "keywords": [
+      "foetal",
+      "distress",
+      "foetal",
+      "death",
+      "only"
+    ]
+  },
+  {
+    "ayush_code": "SP45 (AAB-33)",
+    "ayush_term": "Cervical spondylosis disorder (TM2)",
+    "keywords": [
+      "cervical",
+      "spondylosis",
+      "disorder",
+      "characterised",
+      "pain",
+      "stiffness",
+      "neck",
+      "this",
+      "explained",
+      "vitiation"
+    ]
+  },
+  {
+    "ayush_code": "AAB-34",
+    "ayush_term": "rectal prolapse (due only to vātadōṣa)",
+    "keywords": [
+      "rectal",
+      "prolapse",
+      "only"
+    ]
+  }
+]

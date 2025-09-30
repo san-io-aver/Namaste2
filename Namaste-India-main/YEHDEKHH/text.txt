@@ -1,0 +1,45 @@
+import json
+from transformers import AutoModelForCausalLM, AutoTokenizer
+import torch
+
+model_name = "meta-llama/Meta-Llama-3-8B-Instruct"
+tokenizer = AutoTokenizer.from_pretrained(model_name)
+model = AutoModelForCausalLM.from_pretrained(
+    model_name,
+    device_map="auto",
+    load_in_4bit=True
+)
+
+# Load your JSON
+with open("ayush_data.json") as f:
+    ayush_rows = json.load(f)
+
+results = []
+
+for row in ayush_rows:
+    ayush_term = row["ayush_term"]
+    definition = row["long_definition"]
+    
+    prompt = f"""
+You are a biomedical researcher with expert knowledge in both traditional Ayurvedic medicine and modern medicine.
+
+Input Data:
+- Ayush Term: "{ayush_term}"
+- Definition: "{definition}"
+
+Instructions:
+Return a JSON mapping this Ayush term to modern medical equivalents.
+"""
+    inputs = tokenizer(prompt, return_tensors="pt").to("cuda")
+    output = model.generate(**inputs, max_new_tokens=150)
+    text = tokenizer.decode(output[0], skip_special_tokens=True)
+    
+    # Optional: parse JSON safely
+    try:
+        results.append(json.loads(text))
+    except json.JSONDecodeError:
+        results.append({"ayush_term": ayush_term, "error": "invalid JSON output"})
+
+# Save results
+with open("ayush_mapped.json", "w") as f:
+    json.dump(results, f, indent=2)

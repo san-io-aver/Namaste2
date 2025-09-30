@@ -1,0 +1,11 @@
+{
+  "resourceType": "ConceptMap",
+  "status": "active",
+  "group": [
+    {
+      "source": "NAMASTE",
+      "target": "ICD-11",
+      "element": []
+    }
+  ]
+}
