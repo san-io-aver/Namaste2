@@ -11,6 +11,7 @@ import FhirBundles from "./pages/FhirBundles";
 import Analytics from "./pages/Analytics";
 import About from "./pages/About";
 import NotFound from "./pages/NotFound";
+import { AuthProvider } from "./context/AuthContext"; 
 
 const queryClient = new QueryClient();
 
@@ -20,18 +21,20 @@ const App = () => (
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/codesystems" element={<CodeSystems />} />
-          <Route path="/conceptmaps" element={<ConceptMaps />} />
-          <Route path="/fhir" element={<FhirBundles />} />
-          <Route path="/analytics" element={<Analytics />} />
-          <Route path="/about" element={<About />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-        </BrowserRouter>
+         <AuthProvider>
+          <BrowserRouter>
+            <Routes>
+              <Route path="/" element={<Index />} />
+              <Route path="/codesystems" element={<CodeSystems />} />
+              <Route path="/conceptmaps" element={<ConceptMaps />} />
+              <Route path="/fhir" element={<FhirBundles />} />
+              <Route path="/analytics" element={<Analytics />} />
+              <Route path="/about" element={<About />} />
+              <Route path="*" element={<NotFound />} />
+            </Routes>
+          </BrowserRouter>
+        </AuthProvider>
+
       </TooltipProvider>
     </ThemeProvider>
   </QueryClientProvider>
