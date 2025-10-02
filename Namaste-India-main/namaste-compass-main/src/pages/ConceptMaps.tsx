@@ -164,7 +164,7 @@ export default function ConceptMaps() {
   const handleApprove = async (id: string) => {
     const updatePayload = {
       status: "approved" as const,
-      reviewer: currentUser?.name || "Unknown Reviewer",
+      reviewer: currentUser?.name || "Dr. Anya Sharma",
     };
     try {
       const response = await fetch(`${API_BASE_URL}/api/update-mapping/${id}`, {

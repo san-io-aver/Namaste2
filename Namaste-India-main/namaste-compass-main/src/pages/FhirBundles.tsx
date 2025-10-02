@@ -31,78 +31,6 @@ interface FhirBundle {
   }>
 }
 
-const sampleProcessedBundle: FhirBundle = {
-  resourceType: "Bundle",
-  id: "namaste-processed-example",
-  type: "collection",
-  timestamp: "2024-09-09T10:30:00Z",
-  total: 3,
-  entry: [
-    {
-      resource: {
-        resourceType: "Patient",
-        id: "patient-001",
-        name: [{ given: ["Priya"], family: "Sharma" }],
-        gender: "female",
-        birthDate: "1985-03-15",
-        identifier: [
-          {
-            system: "http://namaste.org/patient-id",
-            value: "PAT001"
-          }
-        ]
-      }
-    },
-    {
-      resource: {
-        resourceType: "Condition", 
-        id: "condition-001",
-        subject: { reference: "Patient/patient-001" },
-        code: {
-          coding: [
-            {
-              system: "http://namaste.org/codesystem/ayurveda",
-              code: "AY004",
-              display: "अग्निमान्द्य (Agnimandya)"
-            },
-            {
-              system: "http://id.who.int/icd/release/11/2019-04",
-              code: "DB91",
-              display: "Dyspepsia"
-            }
-          ]
-        },
-        clinicalStatus: {
-          coding: [
-            {
-              system: "http://terminology.hl7.org/CodeSystem/condition-clinical",
-              code: "active"
-            }
-          ]
-        },
-        recordedDate: "2024-09-09"
-      }
-    },
-    {
-      resource: {
-        resourceType: "Observation",
-        id: "observation-001", 
-        subject: { reference: "Patient/patient-001" },
-        status: "final",
-        code: {
-          coding: [
-            {
-              system: "http://namaste.org/codesystem/ayurveda",
-              code: "DOSHA_ASSESS",
-              display: "Dosha Assessment"
-            }
-          ]
-        },
-        valueString: "Vata-Pitta predominant constitution with Agni mandya"
-      }
-    }
-  ]
-}
 
 export default function FhirBundles() {
   const [selectedFile, setSelectedFile] = useState<File | null>(null)
@@ -111,6 +39,7 @@ export default function FhirBundles() {
   const [processedBundle, setProcessedBundle] = useState<FhirBundle | null>(null)
   const [validationStatus, setValidationStatus] = useState<'valid' | 'invalid' | null>(null)
   const [dragOver, setDragOver] = useState(false)
+  const API_BASE_URL = "http://127.0.0.1:8000";
 
   const handleFileSelect = (file: File) => {
     setSelectedFile(file)
@@ -137,30 +66,95 @@ export default function FhirBundles() {
     setDragOver(false)
   }
 
-  const processBundle = async () => {
-    if (!selectedFile) return
-    
-    setIsProcessing(true)
-    setProcessingProgress(0)
-    
-    // Simulate processing steps
-    const steps = [
-      { name: "Validating FHIR structure", duration: 1000 },
-      { name: "Extracting NAMASTE terms", duration: 1500 },
-      { name: "Mapping to ICD-11", duration: 2000 },
-      { name: "Generating enhanced bundle", duration: 800 }
-    ]
-    
-    for (let i = 0; i < steps.length; i++) {
-      await new Promise(resolve => setTimeout(resolve, steps[i].duration))
-      setProcessingProgress(((i + 1) / steps.length) * 100)
-    }
-    
-    setIsProcessing(false)
-    setProcessedBundle(sampleProcessedBundle)
-    setValidationStatus('valid')
-  }
+   const processBundle = async () => {
+    if (!selectedFile) return;
 
+    setIsProcessing(true);
+    setProcessingProgress(0);
+    setProcessedBundle(null);
+    setValidationStatus(null);
+    
+    try {
+      // Step 1: Read and parse the uploaded FHIR Bundle
+      const fileContent = await selectedFile.text();
+      const originalBundle: FhirBundle = JSON.parse(fileContent);
+      setProcessingProgress(25); 
+      await new Promise(resolve => setTimeout(resolve, 500));
+      
+      // ==========================================================
+      // CHANGE 1: Use a more readable variable name: processedBundleCopy
+      // ==========================================================
+      const processedBundleCopy = JSON.parse(JSON.stringify(originalBundle));
+
+      // Step 2: Find all 'Condition' resources with NAMASTE codes
+      const conditionEntries = processedBundleCopy.entry.filter(
+        (entry: any) =>
+          entry.resource?.resourceType === "Condition" &&
+          entry.resource.code?.coding?.some((c: any) => c.system?.includes("namaste"))
+      );
+      setProcessingProgress(50);
+      await new Promise(resolve => setTimeout(resolve, 500));
+
+      // Step 3: Loop through each condition and map its NAMASTE term
+      for (const entry of conditionEntries) {
+        const namasteCoding = entry.resource.code.coding.find((c: any) => c.system.includes("namaste"));
+        
+        if (namasteCoding) {
+          const payload = {
+            ayush_term: namasteCoding.display,
+            ayush_code: namasteCoding.code,
+          };
+          
+          console.log("Sending to API:", payload);
+
+          const response = await fetch(`${API_BASE_URL}/api/map-concept`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+
+          if (!response.ok) {
+            throw new Error(`API call failed for term: ${namasteCoding.display}`);
+          }
+
+          const mappingResult = await response.json();
+          console.log("Received from API:", mappingResult);
+          
+          if (mappingResult.matches && mappingResult.matches.length > 0) {
+            const bestMatch = mappingResult.matches[0];
+            
+            const icdCodeExists = entry.resource.code.coding.some((c: any) => c.code === bestMatch.icd_id);
+            if (!icdCodeExists) {
+              entry.resource.code.coding.push({
+                system: "http://id.who.int/icd/entity",
+                code: bestMatch.icd_id,
+                display: bestMatch.title,
+              });
+            }
+          }
+        }
+      }
+      setProcessingProgress(75);
+      await new Promise(resolve => setTimeout(resolve, 1000));
+
+      // Step 4: Finalize and update the state
+      setProcessingProgress(100);
+      await new Promise(resolve => setTimeout(resolve, 500));
+
+      // ==========================================================
+      // CHANGE 2: Use the correct variable name here
+      // ==========================================================
+      setProcessedBundle(processedBundleCopy);
+      
+      setValidationStatus("valid");
+
+    } catch (error) {
+      console.error("Error processing FHIR bundle:", error);
+      setValidationStatus("invalid");
+    } finally {
+      setIsProcessing(false);
+    }
+  };
   const downloadProcessedBundle = () => {
     if (!processedBundle) return
     

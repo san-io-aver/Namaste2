@@ -30,7 +30,7 @@ const teamMembers = [
     image: "👩‍💻"
   },
   {
-    name: "Sanyio Sreekanth",
+    name: "Saniyo Sreekanth",
     role: "Data & Terminology Specialist",
     bio: "Manages and preprocesses the traditional medicine terminology data, ensuring its quality and integrity.",
     image: "👨‍💻"
@@ -59,7 +59,7 @@ export default function About() {
               <span className="text-primary-foreground font-bold text-2xl">न</span>
             </div>
             <h1 className="text-4xl font-bold text-foreground mb-4">
-              About NAMASTE Portal
+              About NAMASTE X ICD
             </h1>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
               Bridging traditional Indian medicine with modern healthcare standards through 
@@ -114,12 +114,12 @@ export default function About() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <BookOpen className="w-6 h-6" />
-                What is NAMASTE?
+                What is NAMASTE X ICD?
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
               <p className="text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">NAMASTE</strong> (Network for Ayurveda, Medicine, Alternative, 
+                <strong className="text-foreground">NAMASTE X ICD</strong> (Network for Ayurveda, Medicine, Alternative, 
                 Siddha, Traditional, and Emerging healthcare) is a comprehensive initiative to standardize 
                 and map traditional Indian medicine terminologies to international healthcare classifications.
               </p>
@@ -212,7 +212,7 @@ export default function About() {
               <CardContent className="space-y-4">
                 <p className="text-muted-foreground">
                   For research collaborations, technical support, or general inquiries 
-                  about the NAMASTE platform.
+                  about the NAMASTE X ICD platform.
                 </p>
                 <div className="space-y-3">
                   <Button variant="outline" className="w-full justify-start" onClick={() => openLink("mailto:raghavv.kaushik@gmail.com")}>

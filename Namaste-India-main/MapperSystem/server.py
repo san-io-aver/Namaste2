@@ -91,6 +91,16 @@ class PartialUpdatePayload(BaseModel):
     status: Optional[str] = None
     reviewer: Optional[str] = None
     notes: Optional[str] = None
+
+class ConceptMappingRequest(BaseModel):
+    """
+    Model for receiving a pre-identified NAMASTE concept for direct mapping.
+    """
+    ayush_term: str
+    ayush_code: Optional[str] = None
+    long_definition: Optional[str] = ""
+    keywords: Optional[List[str]] = []
+    
     
 router = APIRouter()
 # -------------------------
@@ -390,6 +400,57 @@ def score_icd_candidates_with_embeddings(query: str, candidates: List[Dict]) -> 
         results.append(cand)
     return sorted(results, key=lambda x: x["final_score"], reverse=True)[:TOP_K]
 
+# You can now REMOVE the HIGH_CONFIDENCE_THRESHOLD variable from your configuration.
+
+# REPLACE your existing perform_icd_mapping function with this simplified version
+async def perform_icd_mapping(
+    ayush_term: str,
+    long_definition: Optional[str] = "",
+    keywords: Optional[List[str]] = []
+) -> List[Dict[str, Any]]:
+    """
+    Core reusable logic that prioritizes any TM2 match. It will only
+    fall back to a broader search if the TM2 chapter yields zero results.
+    """
+    token = get_icd_token()
+
+    # --- Stage 1: Prioritized TM2 Search ---
+    # The new logic trusts any result from TM2, regardless of the calculated score.
+    print(f" -> Stage 1: Attempting prioritized TM2 search with primary term: '{ayush_term}'")
+    tm2_candidates = search_icd_tm2_only(ayush_term, token)
+
+    # If we found ANY candidates in the TM2 chapter, score and return them immediately.
+    if tm2_candidates:
+        print(f" -> SUCCESS: Found {len(tm2_candidates)} candidate(s) in TM2. Scoring and returning immediately.")
+        matches = score_icd_candidates_with_embeddings(ayush_term, tm2_candidates)
+        return matches
+
+    # --- Stage 2: Enhanced Fallback Search ---
+    # This stage will only run if the TM2 search returned ZERO results.
+    print(" -> Stage 2: TM2 search yielded no results. Building enhanced query for fallback search.")
+    
+    query_parts = [ayush_term, long_definition]
+    if keywords:
+        query_parts.append(" ".join(keywords))
+    
+    enhanced_query = " ".join(filter(None, query_parts))
+    print(f" -> Built enhanced query for ICD search: '{enhanced_query[:150]}...'")
+
+    if not enhanced_query.strip():
+        return []
+
+    # Perform the broader ICD-11 search (TM2 first, then all of MMS)
+    fallback_candidates = search_icd_api_with_fallback(enhanced_query, token)
+    
+    if not fallback_candidates:
+        print(" -> Fallback: No candidates returned from ICD API.")
+        return []
+    
+    # Score candidates and return top matches
+    print(f" -> Fallback: Retrieved {len(fallback_candidates)} candidates. Scoring...")
+    fallback_matches = score_icd_candidates_with_embeddings(enhanced_query, fallback_candidates)
+    return fallback_matches
+
 
 @app.get("/api/autocomplete")
 async def autocomplete_endpoint(query: str = Query(..., min_length=1, max_length=50)):
@@ -470,6 +531,31 @@ async def conceptmap_endpoint(query: str = Query(..., min_length=1, max_length=5
 
     return conceptmap_json
 
+# Add this new endpoint alongside your other @app.post endpoints
+
+@app.post("/api/map-concept")
+async def map_concept_endpoint(request: ConceptMappingRequest):
+    """
+    Receives a structured NAMASTE concept (e.g., from a FHIR resource) 
+    and maps it directly to ICD-11.
+    """
+    print(f"\n--- New Concept Mapping Request --- \nReceived AYUSH Term: '{request.ayush_term}'")
+    try:
+        matches = await perform_icd_mapping(
+            ayush_term=request.ayush_term,
+            long_definition=request.long_definition,
+            keywords=request.keywords
+        )
+        
+        # The source_concept is the data we received in the request
+        source_concept_data = request.dict()
+
+        return {"query": request.ayush_term, "source_concept": source_concept_data, "matches": matches}
+
+    except Exception as e:
+        print(f"[ERROR] An unexpected error occurred during concept mapping: {e}")
+        return {"error": "An internal server error occurred.", "details": str(e)}
+    
 @app.get("/api/mappings", response_model=List[Mapping])
 async def get_all_mappings():
     """Fetches all existing concept mappings from the CSV file."""

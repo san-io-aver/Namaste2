@@ -71,19 +71,19 @@ export function ConceptMapVisualizer({
           <marker
             id="arrowhead"
             viewBox="0 0 10 10"
-            refX="8"
+            refX="3"
             refY="5"
             markerWidth="6"
             markerHeight="6"
             orient="auto-start-reverse"
           >
-            <path d="M 0 0 L 10 5 L 0 10 z" fill="#3b82f6" />
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#db2626e0" />
           </marker>
         </defs>
         {/* The animated path */}
         <motion.path
           d="M 10 25 Q 70 0 130 25" // A smoother quadratic curve
-          stroke="#3b82f6" /* blue-500 */
+          stroke="rgba(221, 36, 36, 0.85)" /* blue-500 */
           strokeWidth="2.5"
           fill="transparent"
           markerEnd="url(#arrowhead)"

@@ -1,0 +1,124 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-namaste-initial-encounter",
+  "type": "collection",
+  "timestamp": "2025-10-01T14:20:50.523+05:30",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:patient-123",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-123",
+        "name": [
+          {
+            "family": "Verma",
+            "given": [
+              "Rohan"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1990-05-20"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:encounter-456",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "encounter-456",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-123"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-789",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-789",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-123"
+        },
+        "encounter": {
+          "reference": "urn:uuid:encounter-456"
+        },
+        "code": {
+          "text": "Agnimandya (Weak Digestive Fire)",
+          "coding": [
+            {
+              "system": "http://namaste.gov.in/codesystem/ayurveda",
+              "code": "ASU-D-0001",
+              "display": "Agnimandya"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-101",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-101",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-123"
+        },
+        "encounter": {
+          "reference": "urn:uuid:encounter-456"
+        },
+        "code": {
+          "text": "Amavata (Rheumatoid Arthritis)",
+          "coding": [
+            {
+              "system": "http://namaste.gov.in/codesystem/ayurveda",
+              "code": "ASU-D-0025",
+              "display": "Amavata"
+            },
+            {
+              "system": "http://id.who.int/icd/entity",
+              "code": "SP11",
+              "display": "Rheumatism disorder (TM2)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
